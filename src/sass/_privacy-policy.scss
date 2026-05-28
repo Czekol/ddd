@@ -1,0 +1,20 @@
+.privacy-policy {
+	margin-top: 17.3rem;
+	padding-inline: 2rem;
+	.sub-heading {
+		margin-bottom: 1rem;
+	}
+	&__container {
+		margin-bottom: 5rem;
+
+		&-heading {
+			margin-bottom: 1.5rem;
+			font-size: 1.8rem;
+			line-height: 24px;
+		}
+
+		&-text {
+			line-height: 21px;
+		}
+	}
+}

@@ -1,0 +1,336 @@
+.blog-article {
+	background-color: #f7f7f7;
+	.header-article {
+		padding-inline: 3rem;
+		&__headline {
+			margin-top: 14.4rem;
+			font-size: 2.8rem;
+			line-height: 41px;
+			text-align: center;
+		}
+
+		&-date-box {
+			display: flex;
+			gap: 0.5rem;
+		}
+
+		&__box {
+			display: flex;
+			justify-content: center;
+			gap: 1.3rem;
+			margin-top: 2.2rem;
+			font-size: 1.6rem;
+			height: fit-content;
+			&-icon {
+				width: 16px;
+				height: 16px;
+			}
+
+			&-line {
+				width: 2px;
+				height: 19px;
+				background-color: #008080;
+			}
+		}
+	}
+
+	.main {
+		.article {
+			margin-top: 7rem;
+			padding: 4rem 3rem;
+			background-color: #fff;
+
+			.article-text {
+				color: #2f2f2f;
+				font-size: 1.6rem;
+				line-height: 23px;
+			}
+
+			&__img {
+				margin-bottom: 4.5rem;
+				width: 100%;
+				height: 198px;
+				object-fit: cover;
+			}
+
+			&__contents-page-box {
+				.article-contents-page-box-container {
+					display: flex;
+					flex-direction: column;
+					gap: 1rem;
+				}
+
+				&-title {
+					margin-bottom: 2.2rem;
+					font-size: 2.2rem;
+				}
+
+				&-link {
+					font-size: 1.6rem;
+					color: #008080;
+				}
+			}
+
+			&__info-box {
+				display: flex;
+				flex-direction: column;
+				gap: 1.4rem;
+				margin-top: 3.7rem;
+			}
+
+			&__container {
+				display: flex;
+				flex-direction: column;
+				margin-top: 4.5rem;
+
+				.article__box {
+					&-heading {
+						font-size: 2.2rem;
+						line-height: 30px;
+					}
+
+					.article-text-box {
+						display: flex;
+						flex-direction: column;
+						gap: 1.4rem;
+						margin-top: 1.6rem;
+
+						strong,
+						b {
+							color: #008080;
+						}
+
+						h3 {
+							padding-block: 0.2rem;
+							font-size: 1.7rem;
+							color: #2f2f2f;
+							line-height: 23px;
+						}
+					}
+				}
+			}
+
+			&__ul-container {
+				display: flex;
+				flex-direction: column;
+				gap: 1.5rem;
+
+				.article-ul-container-box {
+					display: flex;
+					align-items: center;
+					gap: 1rem;
+				}
+
+				.article-ul-container-dot {
+					flex-shrink: 0;
+					display: inline-block;
+					width: 4px;
+					height: 4px;
+					border-radius: 50%;
+					background-color: #008080;
+				}
+			}
+		}
+
+		.audit {
+			margin-top: 0;
+		}
+	}
+}
+
+@media (width >= 744px) {
+	.blog-article {
+		.header-article {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			padding-inline: 6rem;
+			&__headline {
+				margin-top: 15.5rem;
+				max-width: 600px;
+				font-size: 4.2rem;
+				line-height: 59px;
+			}
+
+			&__box {
+				gap: 1.8rem;
+				margin-top: 2.5rem;
+				font-size: 1.8rem;
+				&-icon {
+					width: 17px;
+					height: 17px;
+				}
+
+				&-line {
+					width: 2px;
+					height: 20px;
+				}
+			}
+
+			&-date-box {
+				gap: 0.6rem;
+			}
+		}
+
+		.main {
+			.article {
+				margin-inline: auto;
+				margin-top: 7.5rem;
+				padding: 5rem;
+				max-width: 624px;
+
+				.article-text {
+					font-size: 1.7rem;
+					line-height: 25px;
+
+					b {
+						font-size: 1.7rem !important;
+					}
+				}
+
+				&__img {
+					margin-bottom: 5rem;
+					height: 230px;
+				}
+
+				&__contents-page-box {
+					.article-contents-page-box-container {
+						gap: 1.3rem;
+					}
+
+					&-title {
+						margin-bottom: 2.5rem;
+						font-size: 2.4rem;
+					}
+
+					&-link {
+						font-size: 1.7rem;
+					}
+				}
+
+				&__info-box {
+					margin-top: 4.5rem;
+				}
+
+				&__container {
+					margin-top: 5.5rem;
+
+					.article__box {
+						&-heading {
+							font-size: 2.4rem;
+							line-height: 32px;
+						}
+
+						.article-text-box {
+							gap: 1.6rem;
+							margin-top: 1.8rem;
+
+							h3 {
+								font-size: 1.8rem;
+								// padding-block: 0.3rem;
+							}
+						}
+					}
+				}
+
+				&__ul-container {
+					gap: 1.6rem;
+				}
+			}
+		}
+	}
+}
+
+@media (width >= 1444px) {
+	.blog-article {
+		.header-article {
+			&__headline {
+				margin-top: 17rem;
+				max-width: 815px;
+				font-size: 5.8rem;
+				line-height: 81px;
+			}
+
+			&__box {
+				gap: 2rem;
+				margin-top: 3.5rem;
+				font-size: 1.9rem;
+				&-icon {
+					width: 19px;
+					height: 19px;
+				}
+
+				&-line {
+					width: 2px;
+					height: 21px;
+				}
+			}
+
+			&-date-box {
+				gap: 0.7rem;
+			}
+		}
+
+		.main {
+			.article {
+				margin-inline: auto;
+				margin-top: 12rem;
+				padding: 10rem;
+				max-width: 1000px;
+
+				.article-text {
+					font-size: 1.8rxem;
+					line-height: 26px;
+				}
+
+				&__img {
+					margin-bottom: 5.5rem;
+					height: 305px;
+				}
+
+				&__contents-page-box {
+					.article-contents-page-box-container {
+						gap: 1.5rem;
+					}
+
+					&-title {
+						margin-bottom: 2.8rem;
+					}
+
+					&-link {
+						font-size: 1.8rem;
+					}
+				}
+
+				&__info-box {
+					margin-top: 5rem;
+				}
+
+				&__container {
+					margin-top: 7rem;
+
+					.article__box {
+						&-heading {
+							font-size: 2.6rem;
+							line-height: normal;
+						}
+
+						.article-text-box {
+							gap: 1.6rem;
+							margin-top: 2.5rem;
+
+							h3 {
+								font-size: 1.9rem;
+								padding-block: 0.3rem;
+							}
+						}
+					}
+				}
+
+				&__ul-container {
+					// gap: 1.5rem;
+				}
+			}
+		}
+	}
+}

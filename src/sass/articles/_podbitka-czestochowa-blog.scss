@@ -1,0 +1,19 @@
+@media (width >= 744px) {
+	.soffit-czestochowa {
+		.header-article {
+			&__headline {
+				max-width: 818px;
+			}
+		}
+	}
+}
+
+@media (width >= 1444px) {
+	.soffit-czestochowa {
+		.header-article {
+			&__headline {
+				max-width: 1077px;
+			}
+		}
+	}
+}

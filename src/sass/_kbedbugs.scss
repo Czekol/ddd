@@ -1,0 +1,15 @@
+.nests-subpage {
+	&.klobuck-bedbugs {
+		.header-nests {
+			background-image: url('../../dist/img/kbedbugs-hero-mobile.png') !important;
+
+            &__headline {
+                max-width: 273px;
+            }
+
+            &__text {
+                max-width: 268px;
+            }
+		}
+	}
+}

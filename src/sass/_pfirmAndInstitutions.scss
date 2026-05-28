@@ -1,0 +1,15 @@
+.nests-subpage {
+	&.piotrkow-firmAndInstitutions-subpage {
+		.header-nests {
+			background-image: url('../../dist/img/p-firmy-hero-mobile.jpg') !important;
+		}
+
+		.main {
+			.audit {
+				&__btn {
+					line-height: 22px;
+				}
+			}
+		}
+	}
+}

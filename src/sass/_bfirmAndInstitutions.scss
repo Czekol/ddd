@@ -1,0 +1,15 @@
+.nests-subpage {
+	&.bytom-firmAndInstitutions-subpage {
+		.header-nests {
+			background-image: url('../../dist/img/b-firmy-hero-mobile.jpg') !important;
+		}
+
+		.main {
+			.audit {
+				&__btn {
+					// line-height: 22px;
+				}
+			}
+		}
+	}
+}

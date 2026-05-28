@@ -1,0 +1,12 @@
+RewriteEngine on
+RewriteCond %{THE_REQUEST} /index\.html [NC]
+RewriteRule ^(.*?)index\.html$ /$1 [L,R=301,NC,NE]
+RewriteCond %{ENV:HTTPS} !on
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+RewriteRule ^index\.html$ / [NC,R,L]
+
+
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.blysknazawolanie\.pl$ [NC]
+RewriteRule ^(.*)$ https://blysknazawolanie.pl/$1 [L,R=301]

@@ -1,0 +1,29 @@
+.bedbugs-subpage {
+	&.bytom {
+		.header-bedbugs {
+			background-image: url('../../dist/img/hero-pluskwy-mobile.jpg') !important;
+		}
+		.process {
+			&__container {
+				&-img {
+					object-position: center center;
+				}
+			}
+
+			&__bytom-box {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				&-text {
+					text-align: left;
+				}
+			}
+		}
+
+		.faq {
+			a,span {
+				color: #008080;
+			}
+		}
+	}
+}

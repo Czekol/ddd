@@ -1,0 +1,988 @@
+@media (width >= 1440px) {
+	html {
+		scroll-padding-top: 16rem;
+	}
+
+	.nav {
+		padding: 0 12rem 0 11.4rem;
+	}
+
+	.header {
+		display: flex;
+
+		&.wrapper {
+			max-width: 1200px;
+		}
+
+		&__hero-img {
+			position: absolute;
+			right: 0;
+			top: 85px;
+			width: 45vw;
+			height: 726px;
+			order: 2;
+		}
+
+		&__box {
+			padding: 0;
+			margin: 13rem 0 0 0rem;
+			align-items: flex-start;
+			text-align: left;
+
+			&-headline {
+				font-size: 4.9rem;
+				line-height: 68px;
+				max-width: 614px;
+			}
+
+			&-text {
+				margin: 1.5rem 0 7rem;
+				font-size: 2.1rem;
+				max-width: 547px;
+				text-align: left;
+			}
+
+			&-btn {
+				font-size: 2.1rem;
+			}
+		}
+	}
+
+	.main {
+		.section-heading {
+			margin: 15rem 0 12rem;
+			font-size: 4.2rem;
+		}
+		.offer {
+			.section-heading {
+				margin-top: 29.4rem;
+			}
+
+			&__container {
+				gap: 12.4rem;
+			}
+		}
+
+		.stand-out {
+			&__container {
+				gap: 8.1rem;
+			}
+		}
+
+		.audit {
+			margin-top: 15rem;
+
+			.wrapper {
+				place-items: normal;
+				grid-template-columns: repeat(2, 1fr);
+				grid-template-rows: repeat(5, auto);
+				max-width: 1012px;
+				text-align: left;
+			}
+
+			&__headline {
+				grid-column: 1 / 2;
+				grid-row: 1 / 2;
+			}
+
+			&__text {
+				padding: 1.5rem 0 6rem;
+				grid-column: 1 / 2;
+				grid-row: 2 / 3;
+			}
+
+			&__img {
+				grid-column: 2 / 3;
+				grid-row: 1 / 5;
+				justify-self: end;
+				align-self: center;
+				max-width: 414px;
+			}
+
+			&__btn {
+				margin: 0 0 6.7rem;
+				grid-column: 1 / 2;
+				grid-row: 3 / 4;
+				width: fit-content;
+			}
+		}
+
+		.features {
+			&__container {
+				text-align: left;
+
+				&:nth-of-type(2) {
+					margin-block: 14.4rem;
+				}
+			}
+
+			&__text {
+				font-size: 2.1rem;
+				max-width: 507px;
+			}
+
+			&__img {
+				margin-bottom: 10.5rem;
+				width: 507px;
+				height: 379px;
+			}
+
+			.mini-container {
+				display: flex;
+				justify-content: space-between;
+
+				div {
+					align-items: flex-start;
+				}
+
+				&.wrapper {
+					max-width: 1094px;
+				}
+			}
+
+			&__item {
+				font-size: 2.1rem;
+			}
+
+			&__new-box {
+				&:nth-of-type(3) {
+					display: none;
+				}
+				&:nth-of-type(4) {
+					display: block;
+				}
+			}
+		}
+
+		.monitoring {
+			&__img {
+				width: 499px;
+				height: 694px;
+			}
+
+			&__box {
+				&:nth-child(4) {
+					.monitoring__box-text {
+						max-width: 485px;
+					}
+				}
+
+				&-text {
+					max-width: 460px;
+				}
+			}
+		}
+
+		.reviews {
+			margin-top: 15rem;
+		}
+
+		.faq {
+			&__box {
+				&-question {
+					font-size: 2.8rem;
+				}
+
+				&-icon {
+					width: 33px;
+				}
+			}
+		}
+
+		.testtt {
+			display: flex;
+			justify-content: space-between;
+			width: 50%;
+		}
+
+		.cities__container > .testtt:nth-of-type(2) > .city__container:nth-of-type(2) .city__container-headline {
+			// padding-top: 2rem;
+		}
+		.cities__container > .testtt:nth-of-type(1) > .city__container:nth-of-type(2) .city__container-headline {
+			// padding-top: 2rem;
+		}
+
+		.cities__container > .testtt:nth-of-type(1) {
+			width: 554px;
+		}
+		.cities__container > .testtt:nth-of-type(2) {
+			width: 516px;
+		}
+
+		.cities {
+			margin-block: 15rem;
+			&__container {
+				max-width: 1200px;
+			}
+
+			.city__container {
+				margin-bottom: 0;
+
+				&.firm {
+					margin-top: 7rem;
+				}
+			}
+		}
+	}
+
+	.footer {
+		margin-top: 15rem;
+
+		&__body {
+			&-container {
+				&.wrapper {
+					max-width: 1200px;
+				}
+			}
+		}
+		&__body {
+			&-container {
+				padding-inline: 0rem;
+			}
+		}
+
+		&__img-box {
+			gap: 10.6rem;
+			margin-top: 0;
+			padding-inline: 0;
+			justify-content: stretch;
+			width: auto;
+			&.tablet {
+				display: none;
+			}
+
+			&.desktop {
+				display: flex;
+			}
+		}
+
+		&__big-family {
+			width: 152px;
+			height: 143px;
+		}
+
+		&__known-company {
+			width: 215px;
+		}
+	}
+
+	.subpage {
+		.about {
+			&__container {
+				gap: 6.5rem;
+			}
+
+			&__img {
+				flex-shrink: 0;
+				max-width: 500px;
+				height: 585px;
+			}
+
+			&__box {
+				min-height: 585px;
+				justify-content: space-between;
+				align-items: flex-start;
+				&-text {
+					font-size: 2.1rem;
+				}
+			}
+
+			&__box-contact {
+				display: flex;
+				flex-direction: column;
+				font-size: 2.1rem;
+				&-box {
+					display: flex;
+					align-items: center;
+					height: 25px;
+					&:nth-child(1) {
+						margin-bottom: 0.9rem;
+					}
+
+					&-icon {
+						margin-right: 1rem;
+						filter: invert(1) brightness(0);
+
+						&.phone {
+							width: 18.1px;
+							height: 18.1px;
+						}
+
+						&.mail {
+							width: 18.5px;
+							height: 15.5px;
+						}
+					}
+
+					&-link {
+						color: #000;
+					}
+				}
+			}
+		}
+
+		.certificates {
+			&__box {
+				max-width: 1116px;
+				gap: 4rem;
+
+				&-img {
+					width: calc(25% - 30px);
+				}
+			}
+		}
+
+		.our-work {
+			&__box {
+				grid-template-columns: repeat(4, 1fr);
+				grid-template-rows: repeat(4, 213px);
+
+				&-img {
+					&--5 {
+						grid-column: 4 / 5;
+						grid-row: 1 / 2;
+					}
+
+					&--6 {
+						grid-column: 4 / 5;
+						grid-row: 2 / 3;
+					}
+
+					&--8 {
+						grid-column: 3 / 4;
+					}
+
+					&--8 {
+						grid-row: 3 / 4;
+					}
+
+					&--11 {
+						grid-row: 4 / 5;
+					}
+
+					&--7 {
+						grid-column: 4 / 5;
+						grid-row: 3 / 5;
+					}
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		.header-nests {
+			height: 390px;
+
+			&__headline {
+				max-width: 816px;
+				font-size: 5.1rem;
+				line-height: 68px;
+			}
+
+			&__text {
+				font-size: 2.3rem;
+			}
+		}
+
+		.nests {
+			.section-heading {
+				margin-bottom: 12rem;
+			}
+
+			&__container {
+				display: flex;
+				flex-direction: row;
+				justify-content: space-between;
+				max-width: 1320px;
+				height: auto;
+				// + 120px, bcs of padding
+
+				&-img {
+					width: 537px;
+					height: 345px;
+				}
+
+				&-text-box {
+					margin-bottom: 0rem;
+					width: 598px;
+					text-align: left;
+				}
+			}
+		}
+
+		.audit {
+			.wrapper {
+				max-width: 936px;
+			}
+
+			&__headline {
+				font-size: 4.8rem;
+				line-height: 68px;
+			}
+
+			&__text {
+				font-size: 2rem;
+			}
+
+			&__img {
+				width: 340px;
+				height: 327px;
+			}
+
+			&__btn {
+				font-size: 2rem;
+			}
+		}
+
+		.faq {
+			&__container {
+				max-width: 840px;
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.radomsko {
+			.audit {
+				.wrapper {
+					grid-template-columns: repeat(1, 1fr);
+					max-width: 980px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.piotrkow {
+			.audit {
+				.wrapper {
+					grid-template-columns: repeat(1, 1fr);
+					max-width: 980px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck {
+			.audit {
+				.wrapper {
+					grid-template-columns: repeat(1, 1fr);
+					max-width: 975px;
+				}
+			}
+		}
+	}
+
+	.bedbugs-subpage {
+		.audit {
+			&__img {
+				width: 360px;
+				height: 360px;
+			}
+		}
+		.process {
+			&__container {
+				position: relative;
+
+				display: flex;
+				max-width: 1320px;
+
+				&-img {
+					position: sticky;
+					top: 84px;
+					margin-bottom: 0;
+					width: 500px;
+					height: 650px;
+					flex-shrink: 0;
+				}
+
+				.box-container {
+					margin-left: 8.8rem;
+				}
+			}
+
+			&__box {
+				text-align: left;
+
+				&-heading {
+					margin-bottom: 2rem;
+				}
+				&-text {
+					p {
+						margin-bottom: 1rem;
+					}
+				}
+			}
+		}
+		.faq {
+			&__container {
+				max-width: 820px;
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.firmAndInstitutions-subpage {
+			.header-nests {
+				&__headline {
+					max-width: 730px;
+				}
+			}
+			.main {
+				.firm-offer {
+					.section-heading {
+						margin-bottom: 6.5rem;
+					}
+
+					&__box {
+						margin-inline: auto;
+						max-width: 982px;
+					}
+				}
+
+				.logos {
+					&__container {
+						flex-wrap: nowrap;
+						gap: 5rem;
+					}
+				}
+
+				.firm-desc {
+					.section-heading {
+						margin-bottom: 12rem;
+					}
+					&__box {
+						display: flex;
+						justify-content: space-between;
+						max-width: 1200px;
+						width: 100%;
+
+						&-img {
+							margin-top: 0;
+							width: 506px;
+							height: 330px;
+						}
+
+						&-text {
+							margin-bottom: 0;
+							text-align: left;
+							&.mobile {
+								display: none;
+							}
+
+							&.desktop {
+								display: block;
+							}
+
+							&.restaurants {
+								max-width: 584px;
+							}
+
+							&.hotels {
+								max-width: 617px;
+							}
+
+							&.blocks {
+								max-width: 617px;
+							}
+
+							&.shops {
+								max-width: 620px;
+							}
+
+							&.public {
+								max-width: 616px;
+							}
+
+							&.other {
+								max-width: 633px;
+							}
+						}
+					}
+				}
+
+				.audit {
+					margin-top: 15rem;
+
+					.wrapper {
+						place-items: normal;
+						grid-template-columns: repeat(2, 1fr);
+						grid-template-rows: repeat(5, auto);
+						max-width: 1012px;
+						text-align: left;
+					}
+
+					&__headline {
+						font-size: 4.8rem;
+						grid-column: 1 / 2;
+						grid-row: 1 / 2;
+					}
+
+					&__text {
+						font-size: 2rem;
+						line-height: 30px;
+						padding: 1.5rem 0 6rem;
+						grid-column: 1 / 2;
+						grid-row: 2 / 3;
+					}
+
+					&__img {
+						grid-column: 2 / 3;
+						grid-row: 1 / 5;
+						justify-self: end;
+						align-self: center;
+						width: 414px;
+						height: auto;
+					}
+
+					&__btn {
+						font-size: 2rem;
+						margin: 0 0 6.7rem;
+						grid-column: 1 / 2;
+						grid-row: 3 / 4;
+						width: fit-content;
+					}
+				}
+			}
+		}
+	}
+
+	.bedbugs-subpage {
+		&.bytom {
+			.header-bedbugs {
+				&__headline {
+					max-width: 800px;
+				}
+			}
+			.process {
+				&__bytom-box {
+					align-items: start;
+				}
+			}
+			.audit {
+				.wrapper {
+					grid-template-columns: none;
+					max-width: 950px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.bytom-rodent-control {
+			.audit {
+				.wrapper {
+					grid-template-columns: none;
+					max-width: 950px;
+				}
+			}
+		}
+
+		&.radomsko-rodent-control {
+			.nests {
+				&__container {
+					&-img {
+						height: 404px;
+					}
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.bytom-firmAndInstitutions-subpage {
+			.header-nests {
+				&__headline {
+					max-width: 804px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.bytom-firmAndInstitutions-subpage {
+			.main {
+				.firm-desc {
+					&__box {
+						&-text {
+							&.restaurants {
+								max-width: 592px;
+							}
+
+							&.blocks {
+								max-width: 596px;
+							}
+
+							&.shops {
+								max-width: 577px;
+							}
+
+							&.public {
+								max-width: 572px;
+							}
+
+							&.other {
+								max-width: 613px;
+							}
+						}
+					}
+				}
+
+				.audit {
+					&__headline {
+						grid-column: 1 / 3;
+					}
+
+					&__text {
+						max-width: 534px;
+						grid-column: 1 / 3;
+					}
+					.wrapper {
+						max-width: 1000px;
+					}
+				}
+
+				.faq {
+					&__container {
+						max-width: 953px;
+					}
+				}
+			}
+		}
+	}
+	.nests-subpage {
+		&.klobuck-firmAndInstitutions-subpage {
+			.header-nests {
+				&__headline {
+					max-width: 850px;
+				}
+			}
+
+			.main {
+				.firm-desc {
+					&__box {
+						&-text {
+							&.restaurants {
+								max-width: 606px;
+							}
+
+							// &.blocks {
+							// 	max-width: 596px;
+							// }
+
+							&.shops {
+								max-width: 632px;
+							}
+
+							&.public {
+								max-width: 580px;
+							}
+
+							&.other {
+								max-width: 628px;
+							}
+						}
+					}
+				}
+
+				.faq {
+					&__container {
+						max-width: 877px !important;
+
+						.faq__box {
+							margin-bottom: 2.7rem;
+
+							&-container {
+								padding-bottom: 2.5rem;
+							}
+							&-question {
+								line-height: 38px;
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.piotrkow-rodent-control {
+			.header-nests {
+				&__text {
+					max-width: 800px;
+				}
+			}
+
+			&.nests-subpage {
+				.faq {
+					&__container {
+						max-width: 875px;
+					}
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck-rodent-control {
+			.header-nests {
+				&__headline {
+					max-width: 800px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.piotrkow-disinfection {
+			.header-nests {
+				&__headline {
+					max-width: 900px;
+				}
+			}
+
+			.faq {
+				&__container {
+					max-width: 915px;
+				}
+			}
+		}
+
+		&.radomsko-disinfection {
+			&.radomsko-disinfection {
+				.header-bedbugs {
+					&__text {
+						max-width: 920px;
+					}
+				}
+
+				.nests__container {
+					&-img {
+						height: 403px;
+					}
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.piotrkow-bedbugs {
+			.faq {
+				&__container {
+					max-width: 860px;
+				}
+			}
+		}
+
+		&.radomsko-bedbugs {
+			.nests {
+				&__container {
+					&-img {
+						height: 460px;
+					}
+				}
+			}
+
+			.faq {
+				&__container {
+					max-width: 930px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck-bedbugs {
+			.header-nests {
+				&__headline {
+					max-width: 820px;
+				}
+			}
+
+			.process {
+				&__container {
+					.process__box {
+						&-heading {
+							margin-bottom: 1.5rem;
+							line-height: 38px;
+						}
+					}
+				}
+			}
+
+			.audit {
+				.wrapper {
+					max-width: 1044px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.piotrkow-firmAndInstitutions-subpage {
+			.main {
+				.firm-desc {
+					&__box {
+						&-text {
+							&.shops {
+								max-width: 627px;
+							}
+						}
+					}
+				}
+				.audit {
+					&__text {
+						max-width: 534px;
+					}
+
+					// &__img {
+					// 	margin-right: 3.6rem;
+					// }
+					.wrapper {
+						// padding-inline: 2rem;
+						max-width: 1063px;
+					}
+				}
+
+				.faq {
+					&__container {
+						max-width: 860px;
+					}
+				}
+			}
+		}
+	}
+
+	.privacy-policy {
+		.wrapper {
+			max-width: 900px;
+		}
+	}
+
+	// .nests-subpage {
+	// 	&.bytom {
+	// 		.header-nests {
+	// 			&__headline {
+	// 				max-width: 800px;
+	// 			}
+	// 		}
+	// 	}
+	// }
+}
+
+@media (width >= 2559px) {
+	.header {
+		&__hero-img {
+			width: 46.3vw;
+		}
+	}
+}
+
+@media (width >= 3839px) {
+	.header {
+		&__hero-img {
+			width: 47.5vw;
+		}
+	}
+}

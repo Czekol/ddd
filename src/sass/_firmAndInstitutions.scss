@@ -1,0 +1,285 @@
+.nests-subpage {
+	&.firmAndInstitutions-subpage {
+		.header-nests {
+			background-image: url('../../dist/img/hero-mobile-firm.jpg');
+
+			&__headline {
+				max-width: 280px;
+			}
+		}
+
+		.main {
+			.what-companies {
+				&__container {
+					display: flex;
+					flex-direction: column;
+					gap: 2.7rem;
+				}
+
+				&__box {
+					margin-inline: 2rem;
+					padding: 2.7rem;
+					border: 1px solid #bebebe;
+					// i tu jakies jest te outside / inside / center
+
+					&-img {
+						width: 43px;
+					}
+
+					&-heading {
+						margin-top: 1.3rem;
+						font-size: 2.1rem;
+					}
+
+					&-text {
+						margin-block: 1rem 1.5rem;
+						//? no i tu pytanie jak rozwiązac to z tym tekstem, bo jak się rozszerza strone to ten box tez nie i no
+						//! max-width: 2px;
+						line-height: 21px;
+					}
+
+					&-link {
+						color: #008080;
+						font-size: 1.7rem;
+						font-weight: bold;
+					}
+				}
+			}
+
+			.firm-offer {
+				text-align: center;
+				.section-heading {
+					margin-bottom: 2.5rem;
+				}
+
+				padding-inline: 2rem;
+				&__box {
+					display: flex;
+					margin-bottom: 2.5rem;
+					justify-content: center;
+					flex-wrap: wrap;
+
+					&:last-child {
+						margin-bottom: 0;
+					}
+
+					&-heading {
+						margin-bottom: 0.5rem;
+						line-height: 23px;
+					}
+
+					&-text {
+						// display: flex;
+						color: #2f2f2f;
+						line-height: 21px;
+						//? we figmie 22px mam
+
+						a {
+							color: #000;
+							font-weight: bold;
+						}
+					}
+				}
+			}
+
+			// .logos {
+			// 	&__container {
+			// 		display: flex;
+			// 		flex-direction: column;
+			// 		align-items: center;
+			// 		gap: 5.5rem;
+			// 		&-logo {
+			// 			&:nth-child(1) {
+			// 				width: 131px;
+			// 			}
+
+			// 			&:nth-child(2) {
+			// 				width: 164px;
+			// 			}
+
+			// 			&:nth-child(3) {
+			// 				width: 149px;
+			// 			}
+
+			// 			&:nth-child(4) {
+			// 				width: 222px;
+			// 			}
+
+			// 			&:nth-child(5) {
+			// 				width: 183px;
+			// 			}
+
+			// 			&:nth-child(6) {
+			// 				width: 64px;
+			// 			}
+			// 			&:nth-child(7) {
+			// 				width: 176px;
+			// 			}
+			// 			&:nth-child(8) {
+			// 				width: 161px;
+			// 			}
+			// 		}
+			// 	}
+			// }
+
+
+			.logos {
+    // Ukrywamy ewentualny poziomy pasek przewijania na całej sekcji
+    overflow: hidden; 
+
+    &__slider {
+        width: 100%;
+        overflow: hidden;
+        position: relative;
+    }
+
+    &__track {
+        display: flex;
+        // Wymusza rozciągnięcie toru na szerokość obu grup
+        width: max-content; 
+        animation: scrollLogos 30s linear infinite;
+
+        // Opcjonalnie: zatrzymuje przewijanie, gdy użytkownik najedzie myszką
+        &:hover {
+            animation-play-state: paused;
+        }
+    }
+
+    &__group {
+        display: flex;
+        align-items: center;
+        gap: 5.5rem;
+        // Padding równy wartości gap gwarantuje, że odstęp między pierwszą 
+        // a drugą grupą będzie taki sam jak między samymi obrazkami
+        padding-right: 5.5rem; 
+    }
+
+    &__logo {
+        // Zapobiega zmniejszaniu się obrazków przez Flexboxa
+        flex-shrink: 0; 
+        object-fit: contain;
+
+        &:nth-child(1) { width: 131px; }
+        &:nth-child(2) { width: 164px; }
+        &:nth-child(3) { width: 149px; }
+        &:nth-child(4) { width: 222px; }
+        &:nth-child(5) { width: 183px; }
+        &:nth-child(6) { width: 64px; }
+        &:nth-child(7) { width: 176px; }
+        &:nth-child(8) { width: 161px; }
+    }
+}
+
+// Animacja przesuwająca cały tor o połowę w lewo
+@keyframes scrollLogos {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+			.firmAndInstitutions-stand-out {
+				margin-top: 10rem;
+				padding-block: 5.4rem 6rem;
+				background-color: #f3f3f3;
+
+				.section-heading {
+					margin-top: 0;
+				}
+
+				.stand-out__box {
+					&:nth-child(1) {
+						.stand-out__box-img {
+							width: 57px;
+						}
+					}
+					&:nth-child(2) {
+						.stand-out__box-img {
+							width: 64px;
+						}
+					}
+					&:nth-child(3) {
+						.stand-out__box-img {
+							width: 58px;
+						}
+
+						.stand-out__box-text {
+							max-width: 254px;
+						}
+					}
+				}
+			}
+
+			.firm-desc {
+				.section-heading {
+					margin-bottom: 2.5rem;
+					line-height: 34px;
+				}
+				&__box {
+					&-text {
+						margin-bottom: 1.5rem;
+						padding-inline: 2rem;
+						color: #2f2f2f;
+						line-height: 22px;
+						text-align: center;
+
+						&.desktop {
+							display: none;
+						}
+					}
+
+					&-img {
+						margin-top: 3rem;
+						height: 250px;
+						width: 100%;
+						object-fit: cover;
+					}
+				}
+			}
+
+			.audit {
+				margin-top: 10rem;
+				padding-inline: 2rem;
+				background-color: #063737;
+
+				.wrapper {
+					display: grid;
+					place-items: center;
+					text-align: center;
+				}
+
+				&__headline {
+					margin-top: 3.7rem;
+					min-width: 277px;
+					color: #fff;
+					font-size: 2.7rem;
+					font-weight: normal;
+					line-height: 45px;
+				}
+
+				&__text {
+					padding: 0.8rem 0 5.5rem;
+					max-width: 250px;
+					color: #d9d9d9;
+					line-height: 29px;
+				}
+
+				&__img {
+					width: 100%;
+				}
+
+				&__btn {
+					margin: 6.5rem 0 5rem;
+					padding: 2rem 4rem;
+					background-color: #008080;
+					color: #fff;
+					font-size: 1.5rem;
+				}
+			}
+		}
+
+
+	}
+}

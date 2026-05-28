@@ -1,0 +1,13 @@
+.bedbugs-subpage {
+	&.bytom-disinfection {
+		//? Tutaj musiałem użycz header-nests, bo  ten suheadline też jest skopiowany
+		//?  z gniazd a nie robiony na odpluskiwaniu
+		.header-nests {
+			background-image: url('../../dist/img/hero-dezynfekcja-mobile.jpg') !important;
+
+			&__text {
+				max-width: 291px;
+			}
+		}
+	}
+}

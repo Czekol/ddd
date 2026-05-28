@@ -1,0 +1,685 @@
+@media (width >= 1024px) {
+	.nav {
+		padding: 0 8rem 0 7.4rem;
+
+		&__hamburger {
+			display: none;
+		}
+
+		&__links {
+			position: static;
+			flex-direction: row;
+			padding-top: 0rem;
+			width: auto;
+			background-color: rgba(255, 0, 0, 0);
+			transform: translateX(0%);
+			height: fit-content;
+
+			.dropdown-menu {
+				position: relative;
+				margin-right: 6.4rem;
+				margin-bottom: 0;
+				height: max-content;
+
+				&:hover .dropdown-menu__box {
+					display: flex;
+				}
+
+				&__box {
+					padding-top: 28px;
+					position: absolute;
+					left: 50%;
+					top: 100%;
+					transform: translate(-50%);
+					display: none;
+					flex-direction: column;
+
+					&-link {
+						display: flex;
+						align-items: center;
+						padding: 2rem 3.2rem;
+						width: 233px;
+						background-color: #092f2f;
+						border-bottom: 1px solid #0a3333;
+						color: #fff;
+						font-size: 1.8rem;
+						transition: background-color 0.3s;
+
+						&:last-child {
+							background-color: hsl(342, 69%, 67%);
+							border-bottom: none;
+
+							color: #3b272d;
+
+							&:hover {
+								background-color: hsl(342, 69%, 69%);
+							}
+						}
+
+						&:hover {
+							background-color: #0a3333;
+						}
+
+						&-icon {
+							margin-right: 1rem;
+							width: 19px;
+
+							&.black-icon {
+								filter: brightness(0) invert(1);
+							}
+						}
+					}
+				}
+			}
+
+			&-link {
+				display: flex;
+				align-items: center;
+				margin-bottom: 0rem;
+				margin-right: 6.4rem;
+				font-size: 2.2rem;
+
+				&-icon {
+					display: inline-block;
+					margin-left: 0.3rem;
+					width: 15px;
+					height: 15px;
+				}
+				&.remove-desktop {
+					display: none;
+				}
+				&.desktop-hide {
+					display: none;
+				}
+
+				&:last-of-type {
+					margin-right: 0;
+				}
+
+				&[href='index.html#contact'] {
+					margin-right: 0;
+				}
+
+				&.dropdown-menu-desktop {
+					display: block;
+				}
+
+				&.next-offer-btn {
+					display: none;
+				}
+			}
+		}
+	}
+
+	.header {
+		&.wrapper {
+			max-width: 100%;
+		}
+		&__hero-img {
+			height: 380px;
+		}
+
+		&__box {
+			&-headline {
+				max-width: 746px;
+			}
+
+			&-text {
+				max-width: 662px;
+			}
+		}
+	}
+
+	.main {
+		.offer {
+			margin-inline: 8rem;
+
+			&__container {
+				display: flex;
+				justify-content: center;
+				flex-wrap: wrap;
+				gap: 9rem;
+			}
+
+			&__box {
+				&:nth-of-type(2) {
+					margin-block: 0rem;
+				}
+			}
+		}
+
+		.stand-out {
+			margin-inline: 8rem;
+			&__container {
+				display: flex;
+				justify-content: center;
+				flex-wrap: wrap;
+				gap: 9rem;
+			}
+
+			&__box {
+				justify-content: flex-end;
+				&:nth-of-type(2) {
+					margin-block: 0rem;
+				}
+			}
+		}
+
+		.features {
+			&__container {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+			}
+			.mini-container {
+				div {
+					display: flex;
+					flex-direction: column;
+					align-items: center;
+				}
+			}
+
+			&__text {
+				padding: 2.5rem 0 5rem 0;
+				width: 675px;
+			}
+
+			&__img {
+				padding-inline: 0;
+				width: 675px;
+			}
+		}
+
+		.monitoring {
+			&__container {
+				position: relative;
+				display: flex;
+				justify-content: center;
+			}
+
+			&__img {
+				position: sticky;
+				top: 84px;
+				margin-bottom: 0;
+				width: 390px;
+			}
+
+			&__box {
+				padding: 0;
+				margin-left: 6.6rem;
+				align-items: start;
+				&-headline {
+					text-align: left;
+				}
+
+				&-text {
+					text-align: left;
+				}
+			}
+		}
+
+		.reviews {
+			&__box {
+				&-icon {
+					width: 80px;
+				}
+
+				&-text {
+					font-size: 2.2rem;
+				}
+			}
+		}
+
+		.faq {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+
+			&__container {
+				width: 680px;
+			}
+		}
+
+		.cities {
+			&__container {
+				max-width: 680px;
+			}
+		}
+	}
+	.footer {
+		&__nav {
+			padding-inline: 8rem;
+
+			&-link {
+				font-size: 2.2rem;
+
+				&:nth-child(4) {
+					padding-right: 0;
+				}
+			}
+		}
+
+		&__body {
+			&-container {
+				padding-inline: 8rem;
+			}
+		}
+
+		&__img-box {
+			padding-inline: 11.3rem 8rem;
+			// flex-direction: row;
+			// justify-content: space-between;
+			// gap: 6rem;
+			// margin-top: 6rem;
+		}
+	}
+
+	.subpage {
+		padding-inline: 8rem;
+
+		.about {
+			&__container {
+				flex-direction: row;
+				align-items: flex-start;
+				gap: 4rem;
+
+				&.wrapper {
+					max-width: 1117px;
+				}
+			}
+
+			&__img {
+				margin-bottom: 0;
+				max-width: 405px;
+				height: 590px;
+			}
+
+			&__box {
+				&-text {
+					text-align: left;
+				}
+			}
+
+			&__box-contact {
+				display: none;
+			}
+		}
+
+		.certificates {
+			&__box {
+				&-img {
+					width: calc(25% - 15px);
+				}
+
+				&-special-img {
+					width: 35%;
+					height: fit-content;
+				}
+			}
+		}
+
+		.our-work {
+			&__box {
+				grid-template-columns: repeat(3, 1fr);
+				grid-template-rows: repeat(5, 20.2vw);
+
+				&-img {
+					&--4 {
+						grid-column: 3 / 4;
+						grid-row: 1 / 3;
+					}
+
+					&--7 {
+						grid-row: 3 / 4;
+						grid-column: 3 / 4;
+					}
+
+					&--6 {
+						grid-row: 4 / 5;
+						grid-column: 3 / 4;
+					}
+
+					&--5 {
+						grid-row: 5 / 6;
+					}
+
+					&--11 {
+						grid-row: 5 / 6;
+						grid-column: 2 / 4;
+					}
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		.header-nests {
+			height: 350px;
+
+			&__headline {
+				font-size: 4.4rem;
+				line-height: 65px;
+			}
+
+			&__text {
+				font-size: 2.1rem;
+			}
+		}
+
+		.nests {
+			&__container {
+				max-width: 839px;
+				// +120 ?
+				margin-inline: auto;
+			}
+
+			.section-heading {
+				margin-bottom: 6.5rem;
+			}
+
+			&__container {
+				&-img {
+					width: 100%;
+					height: 335px;
+				}
+			}
+		}
+
+		.audit {
+			padding-inline: 8rem;
+			.wrapper {
+				place-items: normal;
+				grid-template-columns: repeat(1fr, fit-content);
+				grid-template-rows: repeat(5, auto);
+				max-width: 864px;
+				text-align: left;
+			}
+			&__headline {
+				grid-column: 1 / 2;
+				grid-row: 1 / 2;
+				font-size: 4.6rem;
+				line-height: 66px;
+			}
+
+			&__text {
+				padding: 1.5rem 0 6rem;
+				grid-column: 1 / 2;
+				grid-row: 2 / 3;
+				font-size: 1.9rem;
+			}
+
+			&__img {
+				grid-column: 2 / 3;
+				grid-row: 1 / 5;
+				justify-self: end;
+				align-self: center;
+				width: 322px;
+			}
+
+			&__btn {
+				margin: 0 0 6.7rem;
+				grid-column: 1 / 2;
+				grid-row: 3 / 4;
+				width: fit-content;
+				font-size: 1.9rem;
+			}
+		}
+
+		.faq {
+			padding-inline: 8rem;
+			&__container {
+				width: 100%;
+				max-width: 820px;
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.firmAndInstitutions-subpage {
+			.main {
+				.what-companies {
+					&__container {
+						gap: 3.3rem;
+					}
+
+					&__box {
+						padding: 3.3rem;
+						max-width: 381px;
+					}
+				}
+
+				.firm-offer {
+					.section-heading {
+						margin-bottom: 6.5rem;
+					}
+
+					padding-inline: 8rem;
+
+					&__box {
+						margin-bottom: 4rem;
+
+						&-heading {
+							margin-bottom: 1.2rem;
+						}
+					}
+				}
+
+				.logos {
+					&__container {
+						gap: 8rem;
+						max-width: 800px;
+					}
+				}
+
+				.firmAndInstitutions-stand-out {
+					margin-inline: 0;
+				}
+
+				.firm-desc {
+					.section-heading {
+						margin-bottom: 6.5rem;
+					}
+				}
+
+				.audit {
+					padding-inline: 8rem;
+					.wrapper {
+						place-items: normal;
+						grid-template-columns: repeat(1fr, fit-content);
+						grid-template-rows: repeat(5, auto);
+						max-width: 864px;
+						text-align: left;
+					}
+					&__headline {
+						grid-column: 1 / 2;
+						grid-row: 1 / 2;
+						font-size: 4.6rem;
+						line-height: 66px;
+					}
+
+					&__text {
+						padding: 1.5rem 0 6rem;
+						max-width: 500px;
+						grid-column: 1 / 2;
+						grid-row: 2 / 3;
+						font-size: 1.9rem;
+					}
+
+					&__img {
+						grid-column: 2 / 3;
+						grid-row: 1 / 5;
+						justify-self: end;
+						align-self: center;
+						width: 360px;
+					}
+
+					&__btn {
+						margin: 0 0 6.7rem;
+						grid-column: 1 / 2;
+						grid-row: 3 / 4;
+						width: fit-content;
+						font-size: 1.9rem;
+					}
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.bytom {
+			.header-nests {
+				&__headline {
+					max-width: 811px;
+				}
+
+				&__text {
+					max-width: 800px;
+				}
+			}
+		}
+	}
+
+	.bedbugs-subpage {
+		.process {
+			&__container {
+				margin-inline: auto;
+				max-width: 839px;
+				// padding-inline: 0rem;
+			}
+		}
+		.audit {
+			&__img {
+				width: 335px;
+				height: 335px;
+			}
+		}
+	}
+
+	.bedbugs-subpage {
+		&.bytom {
+			.header-bedbugs {
+				&__headline {
+					max-width: 700px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.bytom-rodent-control {
+			.audit {
+				.wrapper {
+					max-width: 900px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck-rodent-control {
+			.faq {
+				&__container {
+					max-width: 887px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.bytom-firmAndInstitutions-subpage {
+			.header-nests {
+				&__headline {
+					max-width: 704px;
+				}
+			}
+
+			.main {
+				.audit {
+					&__text {
+						max-width: 506px;
+					}
+					.wrapper {
+						max-width: 935px;
+					}
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.piotrkow-disinfection {
+			.header-nests {
+				&__headline {
+					max-width: 800px;
+				}
+			}
+
+			.faq {
+				&__container {
+					max-width: 890px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.piotrkow-firmAndInstitutions-subpage {
+			.main {
+				.audit {
+					.wrapper {
+						max-width: 942px;
+					}
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck-firmAndInstitutions-subpage {
+			.audit {
+				.wrapper {
+					max-width: 910px !important;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck-bedbugs {
+			.header-nests {
+				&__headline {
+					max-width: 720px;
+				}
+
+				&__text {
+					max-width: 905px;
+				}
+			}
+
+			.audit {
+				.wrapper {
+					max-width: 900px;
+				}
+			}
+		}
+	}
+
+	.privacy-policy {
+		padding-inline: 8rem;
+		.sub-heading {
+			margin-bottom: 1.5rem;
+		}
+		&__container {
+			margin-bottom: 7rem;
+			&-heading {
+				margin-bottom: 3rem;
+				font-size: 2.5rem;
+			}
+
+			&-text {
+				line-height: 25px;
+				font-size: 2rem;
+			}
+		}
+	}
+}

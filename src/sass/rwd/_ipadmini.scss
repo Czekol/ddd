@@ -1,0 +1,1048 @@
+@media (width >= 744px) {
+	html {
+		scroll-padding-top: 15rem;
+	}
+
+	body {
+		font-size: 2rem;
+	}
+
+	.nav {
+		padding: 0 6rem 0 5.4rem;
+		height: 85px;
+
+		&__logo {
+			width: 81px;
+		}
+
+		&__hamburger {
+			width: 39.6px;
+			height: 30.8px;
+		}
+
+		&__links {
+			top: 85px;
+			// padding-top: 15rem;
+			// padding-top: 13rem;
+
+			.dropdown-menu {
+				// margin-bottom: 8rem;
+				// margin-bottom: 7.5rem;
+			}
+
+			&-link {
+				// margin-bottom: 8rem;
+				margin-bottom: 6.5rem;
+				font-size: 3.4rem;
+
+				&-icon {
+					width: 17px;
+				}
+			}
+		}
+	}
+
+	.header {
+		margin-top: 85px;
+
+		&__hero-img {
+			background-image: url('../../../dist/img/4345.jpg');
+
+			height: 330px;
+			background-position: 50% 28%;
+		}
+
+		&__box {
+			margin-top: 6.5rem;
+
+			&-headline {
+				max-width: 726px;
+				font-size: 4.2rem;
+				line-height: 65px;
+			}
+
+			&-text {
+				margin: 1rem 0 7rem;
+				max-width: 514px;
+				line-height: 32px;
+			}
+
+			&-btn {
+				font-size: 2rem;
+			}
+		}
+	}
+
+	.main {
+		.section-heading {
+			margin: 13rem 0 11rem;
+			font-size: 4.1rem;
+		}
+
+		.offer {
+			&__box {
+				&:nth-of-type(2) {
+					margin-block: 9rem;
+				}
+
+				&-img {
+					margin-bottom: 2.5rem;
+					width: 70px;
+				}
+
+				&-headline {
+					font-size: 3.3rem;
+				}
+
+				&-text {
+					margin-block: 2.5rem;
+					max-width: 315px;
+					line-height: 32px;
+				}
+
+				&-link {
+					font-size: 2rem;
+				}
+			}
+		}
+
+		.stand-out {
+			&__box {
+				&:nth-of-type(2) {
+					margin-block: 9rem;
+				}
+
+				&-img {
+					width: 70px;
+				}
+
+				&-headline {
+					padding-block: 2.5rem;
+					font-size: 3.3rem;
+				}
+
+				&-text {
+					max-width: 346px;
+					line-height: 32px;
+				}
+			}
+
+			&__info {
+				margin-top: 7rem;
+				font-size: 2.2rem;
+			}
+		}
+
+		.audit {
+			margin-top: 13rem;
+
+			&__headline {
+				max-width: 580px;
+				font-size: 4.8rem;
+				line-height: 68px;
+			}
+
+			&__text {
+				padding: 1.2rem 0 5rem;
+				max-width: 514px;
+			}
+
+			&__img {
+				max-width: 408px;
+			}
+
+			&__btn {
+				font-size: 2rem;
+			}
+		}
+
+		.features {
+			&__container {
+				&:nth-of-type(2) {
+					margin-block: 10rem;
+				}
+			}
+
+			&__headline {
+				font-size: 3.3rem;
+			}
+
+			&__text {
+				padding: 2.5rem 6rem 5rem;
+				line-height: 35px;
+			}
+
+			&__img {
+				padding-inline: 6rem;
+				height: 330px;
+			}
+
+			&__contains {
+				margin-bottom: 3rem;
+			}
+
+			&__new-box {
+				&:nth-of-type(2) {
+					display: none;
+				}
+
+				&:nth-of-type(3) {
+					display: block;
+				}
+			}
+
+			&__new-class {
+				display: flex;
+				justify-content: center;
+				align-items: center;
+
+				.features__box {
+					padding-bottom: 0;
+				}
+			}
+
+			&__item-dott {
+				&.hide {
+					display: inline-block;
+				}
+			}
+
+			&__box {
+				padding-bottom: 1.2rem;
+			}
+		}
+
+		.monitoring {
+			&__img {
+				width: 408px;
+				height: 505px;
+			}
+
+			&__box {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				margin-bottom: 7.5rem;
+
+				&-headline {
+					margin-bottom: 1.9rem;
+					font-size: 2.7rem;
+				}
+
+				&-text {
+					max-width: 407px;
+					line-height: 32px;
+				}
+			}
+		}
+
+		.reviews {
+			margin-top: 13rem;
+			padding: 9.1rem 6rem 10rem;
+			&__box {
+				width: 367px;
+
+				&-icon {
+					width: 75px;
+				}
+
+				&-text {
+					margin: 3rem 0 4rem;
+					font-size: 2.1rem;
+				}
+
+				&-name {
+					font-size: 2rem;
+				}
+			}
+		}
+
+		.faq {
+			padding-inline: 6rem;
+
+			&__box {
+				margin-bottom: 3.5rem;
+
+				&-container {
+					padding-bottom: 2.5rem;
+				}
+
+				&-question {
+					font-size: 2.7rem;
+				}
+
+				&-icon {
+					width: 31px;
+				}
+			}
+		}
+		//
+
+		.cities {
+			margin-block: 13rem;
+			padding-inline: 6rem;
+
+			&__container {
+				display: flex;
+				justify-content: space-between;
+				flex-wrap: wrap;
+				width: 100%;
+				// gap: 15rem;
+			}
+
+			.city__container {
+				margin-bottom: 7rem;
+
+				&.firm {
+					width: 500px;
+				}
+
+				&-headline {
+					margin-bottom: 4.5rem;
+					max-width: 232px;
+					line-height: 40px;
+					font-size: 3rem;
+				}
+
+				&-box {
+					div {
+						padding-bottom: 1.8rem;
+					}
+					&-name {
+						font-size: 2rem;
+					}
+				}
+			}
+		}
+		.cities__container > div:first-child > .city__container:first-child .city__container-headline {
+			// margin-bottom: 2.5rem;
+		}
+		.cities__container > div:nth-of-type(2) > .city__container:first-of-type .city__container-headline {
+			// padding-top: 2rem;
+		}
+
+		.cities__container > .testtt:nth-of-type(1) > .city__container:last-of-type {
+			margin-bottom: 0;
+		}
+	}
+
+	.footer {
+		margin-top: 13rem;
+
+		&__nav {
+			padding-inline: 6rem;
+			&-icon {
+				width: 41.67px;
+				height: 41.56px;
+			}
+			&-link {
+				padding-right: 5rem;
+				font-size: 2.2rem;
+
+				&:nth-child(2) {
+					padding-right: 0;
+				}
+
+				&.hide {
+					&:nth-of-type(1) {
+						display: inline-block;
+					}
+				}
+			}
+		}
+
+		&__body {
+			padding-block: 7rem;
+			font-size: 2.1rem;
+
+			&-container {
+				padding-inline: 6rem;
+				width: 100%;
+				display: flex;
+				justify-content: space-between;
+				&.wrapper {
+					max-width: 1360px;
+				}
+			}
+		}
+
+		&__left-box {
+			flex-direction: row;
+
+			&-icon {
+				width: 27px;
+				height: 31.5px;
+				margin-right: 1.5rem;
+			}
+
+			&-text {
+				max-width: 254px;
+			}
+		}
+
+		&__right-box {
+			margin-top: 0;
+
+			&-link {
+				margin-bottom: 1.2rem;
+
+				// &-flag-icon {
+				// 	width: 20px;
+				// }
+			}
+		}
+
+		&__img-box {
+			padding-inline: 9.8rem 6rem;
+			max-width: 1360px;
+			width: 100%;
+			flex-direction: row;
+			justify-content: space-between;
+			gap: 6rem;
+			margin-top: 6rem;
+			&.mobile {
+				display: none;
+			}
+
+			&.tablet {
+				display: flex;
+			}
+		}
+
+		&__big-family {
+			width: 215px;
+		}
+
+		&__known-company {
+			width: 256px;
+			align-self: flex-start;
+		}
+
+		&__copyright {
+			font-size: 2rem;
+		}
+	}
+
+	.subpage {
+		padding-inline: 6rem;
+
+		.about {
+			margin-top: 21.5rem;
+			.section-heading {
+				margin-top: 0;
+			}
+			&__box {
+				line-height: 32px;
+			}
+		}
+
+		.certificates {
+			&__box {
+				&-img {
+					width: calc(33% - 12px);
+				}
+
+				&-special-img {
+					width: 46.5%;
+				}
+			}
+		}
+
+		.our-work {
+			&__box {
+				grid-template-columns: repeat(2, 1fr);
+				grid-template-rows: repeat(8, 30vw);
+
+				&-img {
+					height: 100%;
+					&--2 {
+						grid-column: 1 / 3;
+						grid-row: 1 / 2;
+					}
+
+					&--1 {
+						grid-column: 2 / 3;
+						grid-row: 2 / 3;
+					}
+
+					&--3 {
+						grid-column: 1 / 2;
+						grid-row: 2 / 3;
+					}
+
+					&--10 {
+						grid-column: 1 /2;
+						grid-row: 3 / 5;
+					}
+
+					&--5 {
+						grid-column: 1 / 2;
+						grid-row: 5 / 7;
+					}
+
+					&--4 {
+						grid-column: 2 / 3;
+						grid-row: 5 / 7;
+					}
+
+					&--7 {
+						grid-column: 1 / 2;
+						grid-row: 7 / 8;
+					}
+
+					&--6 {
+						grid-column: 2 / 3;
+						grid-row: 7 / 8;
+					}
+
+					&--8 {
+						grid-column: 2 / 3;
+						grid-row: 4 / 5;
+					}
+					&--9 {
+						grid-column: 2 / 3;
+						grid-row: 3 / 4;
+					}
+
+					&--11 {
+						grid-column: 1 / 3;
+						grid-row: 8 / 9;
+					}
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		.header-nests {
+			background-image: url('../../../dist/img/nests-desktop-bg.jpg');
+			background-position: center 83%;
+
+			margin-top: 85px;
+			height: 330px;
+
+			&__headline {
+				margin-bottom: 1rem;
+				max-width: 624px;
+				font-size: 4.2rem;
+				line-height: 60px;
+			}
+
+			&__text {
+				max-width: none;
+				font-size: 2rem;
+				line-height: normal;
+			}
+		}
+
+		.nests {
+			.section-heading {
+				margin-bottom: 6rem;
+				line-height: normal;
+			}
+
+			&__container {
+				padding-inline: 6rem;
+				&-img {
+					height: 315px;
+				}
+
+				&-text-box {
+					padding-inline: 0;
+
+					&-text {
+						line-height: 33px;
+					}
+				}
+			}
+		}
+
+		.stand-out {
+			&__box {
+				&-img {
+					&--special-size {
+						width: 71px !important;
+					}
+				}
+			}
+		}
+		.audit {
+			&__headline {
+				font-size: 4.8rem;
+				// line-height: 68px;
+			}
+
+			&__text {
+				padding: 1.5rem 0 5rem;
+				// min-width: 300px;
+			}
+
+			&__img {
+				width: 318px;
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.bytom {
+			.header-nests {
+				background-image: url('../../../dist/img/hero-gniazda-desktop.jpg');
+
+				&__text {
+					max-width: 451px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.radomsko {
+			.header-nests {
+				background-image: url('../../../dist/img/hero-desktop-final.jpg');
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.piotrkow {
+			.header-nests {
+				background-image: url('../../../dist/img/hero-desktop-final-piotrkow.jpg');
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck {
+			.header-nests {
+				background-image: url('../../../dist/img/hero-desktop-final-klobuck.jpg');
+			}
+		}
+	}
+
+	.bedbugs-subpage {
+		.header-bedbugs {
+			background-image: url('../../dist/img/bedbugs-hero-desktop.jpg');
+		}
+
+		.process {
+			&__container {
+				padding-inline: 6rem;
+				&-img {
+					height: 335px;
+				}
+			}
+
+			&__box {
+				padding-inline: 0rem;
+
+				&-heading {
+					font-size: 2.8rem;
+					line-height: normal;
+				}
+
+				&-text {
+					p {
+						font-size: 2rem;
+						line-height: 32px;
+					}
+				}
+			}
+		}
+
+		.stand-out__box:nth-of-type(2) {
+			.stand-out__box-text {
+				max-width: 356px;
+			}
+		}
+
+		.audit {
+			&__img {
+				width: 335px;
+				height: 335px;
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.firmAndInstitutions-subpage {
+			.header-nests {
+				background-image: url('../../../dist/img/hero-img-desktop-firm.jpg');
+				background-position: center 30%;
+
+				&__headline {
+					max-width: 630px;
+				}
+
+				&__text {
+					max-width: fit-content;
+				}
+			}
+
+			.main {
+				.what-companies {
+					&__container {
+						flex-direction: row;
+						justify-content: center;
+						flex-wrap: wrap;
+						gap: 1.8rem;
+						margin-inline: auto;
+						max-width: 1230px;
+					}
+
+					&__box {
+						margin-inline: 0;
+						padding: 2.4rem;
+						max-width: 363px;
+						width: 100%;
+
+						&-img {
+							width: 50px;
+						}
+
+						&-heading {
+							margin-top: 1.5rem;
+							font-size: 2.3rem;
+						}
+
+						&-text {
+							margin-block: 1.1rem 2.5rem;
+							font-size: 1.9rem;
+							line-height: 27px;
+						}
+
+						&-link {
+							font-size: 2rem;
+						}
+					}
+				}
+
+				.firm-offer {
+					.section-heading {
+						margin-bottom: 6rem;
+					}
+
+					padding-inline: 6rem;
+
+					&__box {
+						margin-bottom: 3.5rem;
+
+						&-heading {
+							font-size: 2.3rem;
+						}
+
+						&-text {
+							line-height: 30px;
+						}
+					}
+				}
+
+				.logos {
+					display: flex;
+					flex-direction: column;
+					align-items: center;
+					&__container {
+						flex-direction: row;
+						justify-content: center;
+						flex-wrap: wrap;
+						padding-inline: 6rem;
+						max-width: 800px;
+						align-items: center;
+					}
+				}
+
+				.firmAndInstitutions-stand-out {
+					margin-top: 13rem;
+					padding-block: 9.1rem 10rem;
+
+					.stand-out__box {
+						&:nth-child(1) {
+							.stand-out__box-img {
+								width: 68px;
+							}
+						}
+						&:nth-child(2) {
+							.stand-out__box-img {
+								width: 74px;
+							}
+						}
+						&:nth-child(3) {
+							.stand-out__box-img {
+								width: 70px;
+							}
+
+							.stand-out__box-text {
+								max-width: 330px;
+							}
+						}
+					}
+				}
+
+				.firm-desc {
+					.section-heading {
+						margin-bottom: 6rem;
+					}
+
+					display: flex;
+					flex-direction: column;
+					align-items: center;
+					padding-inline: 6rem;
+
+					&__box {
+						max-width: 719px;
+						&-text {
+							padding-inline: 0;
+
+							line-height: 30px;
+						}
+
+						&-img {
+							height: 335px;
+						}
+					}
+				}
+
+				.audit {
+					margin-top: 13rem;
+
+					&__headline {
+						max-width: 580px;
+						font-size: 4.8rem;
+						line-height: 68px;
+					}
+
+					&__text {
+						padding: 1.2rem 0 5rem;
+						max-width: 514px;
+					}
+
+					&__img {
+						max-width: 408px;
+					}
+
+					&__btn {
+						font-size: 2rem;
+					}
+				}
+			}
+		}
+	}
+
+	.bedbugs-subpage {
+		&.bytom {
+			.header-bedbugs {
+				background-image: url('../../../dist/img/hero-pluskwy-dekstop.jpg') !important;
+			}
+		}
+	}
+	.bedbugs-subpage {
+		&.bytom {
+			.header-bedbugs {
+				&__text {
+					max-width: 700px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.bytom-rodent-control {
+			.header-nests {
+				&__text {
+					max-width: 716px;
+				}
+			}
+		}
+	}
+
+	.bedbugs-subpage {
+		&.bytom-disinfection {
+			.header-nests {
+				&__headline {
+					max-width: 698px;
+				}
+			}
+		}
+
+		&.radomsko-disinfection {
+			&.radomsko-disinfection {
+				.header-bedbugs {
+					background-image: url('../../../dist/img/radomsko-dezynfekcja-hero-desktop.jpg');
+
+					&__headline {
+						max-width: 900px;
+					}
+
+					&__text {
+						max-width: 720px;
+					}
+				}
+			}
+		}
+
+		&.radomsko-bedbugs {
+			.header-nests {
+				background-image: url('../../../dist/img/radomsko-hero-desktop.jpg') !important;
+			}
+		}
+
+		.nests-subpage {
+			&.bytom-rodent-control {
+				.header-nests {
+					background-image: url('../../../dist/img/szczury-hero-desktop.jpg') !important;
+					background-position: 20%;
+				}
+			}
+		}
+
+		.nests-subpage {
+			&.klobuck-rodent-control {
+				.header-nests {
+					background-image: url('../../../dist/img/kderatyzacja-hero-destkop.jpg') !important;
+
+					&__headline {
+						max-width: 700px;
+					}
+				}
+			}
+		}
+
+		.bedbugs-subpage {
+			&.bytom-disinfection {
+				.header-nests {
+					background-image: url('../../../dist/img/hero-dezynfekcja-desktop.jpg') !important;
+					background-position: 20%;
+				}
+			}
+		}
+
+		.nests-subpage {
+			&.bytom-firmAndInstitutions-subpage {
+				.header-nests {
+					background-image: url('../../dist/img/b-firmy-hero-desktop.jpg') !important;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.radomsko-firmAndInstitutions-subpage {
+			.header-nests {
+				background-image: url('../../../dist/img/radomsko-umowa-ddd-hero-desktop.jpg') !important;
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.piotrkow-rodent-control {
+			.header-nests {
+				background-image: url('../../dist/img/p-deratyzacja-hero-desktop.jpg') !important;
+
+				&__text {
+					max-width: 500px;
+				}
+			}
+		}
+
+		&.radomsko-rodent-control {
+			.header-nests {
+				background-image: url('../../../dist/img/radomsko-deratyzacja-hero-desktop.jpg') !important;
+				background-position-y: top 44%;
+
+				&__headline {
+					max-width: 1000px;
+				}
+			}
+		}
+
+		.bedbugs-subpage {
+			&.piotrkow-disinfection {
+				.header-bedbugs {
+					background-size: cover;
+					background-position-y: 22%;
+					background-image: url('../../../dist/img/p-dezynfekcja-hero-desktop.jpg') !important;
+				}
+			}
+		}
+
+		.bedbugs-subpage {
+			&.klobuck-disinfection {
+				.header-bedbugs {
+					background-image: url('../../../dist/img/kdezynfekcja-hero-desktop.jpg') !important;
+					background-position-y: 24%;
+				}
+			}
+		}
+
+		.nests-subpage {
+			&.piotrkow-bedbugs {
+				.header-nests {
+					background-position-y: 50%;
+					background-image: url('../../../dist/img/p-bedbugs-hero-desktop.jpg') !important;
+				}
+			}
+		}
+
+		.nests-subpage {
+			&.klobuck-bedbugs {
+				.header-nests {
+					background-image: url('../../../dist/img/kbedbugs-hero-desktop.png') !important;
+
+					&__headline {
+						max-width: 433px;
+					}
+
+					&__text {
+						max-width: 355px;
+					}
+				}
+			}
+		}
+
+		// .nests-subpage {
+		// 	&.radomsko-bedbugs {
+		// 		.header-nests {
+		// 			background-image: url('../../../dist/img/4345.jpg') !important;
+		// 		}
+		// 	}
+		// }
+
+		.nests-subpage {
+			&.piotrkow-firmAndInstitutions-subpage {
+				.header-nests {
+					background-position-y: 30%;
+					background-image: url('../../dist/img/p-firmy-hero-desktop.jpg') !important;
+				}
+			}
+		}
+
+		.nests-subpage {
+			&.klobuck-firmAndInstitutions-subpage {
+				.header-nests {
+					background-position-y: 65%;
+					background-image: url('../../../dist/img/kfirmy-hero-desktop.jpg') !important;
+
+					&__headline {
+						max-width: 730px;
+					}
+				}
+			}
+		}
+
+		.privacy-policy {
+			margin-top: 21.5rem;
+			padding-inline: 6rem;
+
+			&__container {
+				&-heading {
+					font-size: 2.4rem;
+					line-height: 30px;
+				}
+
+				&-text {
+					line-height: 24px;
+					font-size: 1.9rem;
+				}
+			}
+		}
+	}
+}

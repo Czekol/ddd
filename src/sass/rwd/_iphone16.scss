@@ -1,0 +1,751 @@
+@media (width >= 380px) {
+	html {
+		scroll-padding-top: 13rem;
+	}
+
+	body {
+		font-size: 1.7rem;
+	}
+
+	.nav {
+		padding: 0 3rem 0 2.5rem;
+		height: 77px;
+
+		&__logo {
+			width: 73px;
+		}
+
+		&__hamburger {
+			width: 36px;
+			height: 28px;
+		}
+
+		&__links {
+			top: 77px;
+			// padding-top: 12rem;
+			// padding-top: 10rem;
+
+			.dropdown-menu {
+				// margin-bottom: 7rem;
+				// margin-bottom: 5.5rem;
+			}
+
+			&-link {
+				// margin-bottom: 7rem;
+				margin-bottom: 4.2rem;
+				font-size: 2.9rem;
+			}
+		}
+	}
+
+	.header {
+		margin-top: 77px;
+		&__hero-img {
+			height: 265px;
+		}
+
+		&__box {
+			margin-top: 4rem;
+			padding-inline: 3rem;
+
+			&-headline {
+				max-width: 337px;
+				font-size: 2.8rem;
+				line-height: 46px;
+			}
+
+			&-text {
+				margin: 1rem 0 5.5rem;
+				max-width: 319px;
+				line-height: 30px;
+			}
+
+			&-btn {
+				padding: 2.1rem 4.2rem;
+				font-size: 1.6rem;
+			}
+		}
+	}
+
+	.main {
+		.section-heading {
+			padding-inline: 3rem;
+			margin: 10.5rem 0 8.5rem;
+			font-size: 3rem;
+		}
+
+		.offer {
+			&__box {
+				&-img {
+					width: 60px;
+				}
+
+				&-headline {
+					font-size: 2.7rem;
+				}
+
+				&-text {
+					max-width: 272px;
+					line-height: 30px;
+				}
+
+				&-link {
+					font-size: 1.7rem;
+				}
+			}
+		}
+
+		.stand-out {
+			&__box {
+				&-img {
+					width: 60px;
+				}
+
+				&-headline {
+					font-size: 2.7rem;
+				}
+
+				&-text {
+					max-width: 295px;
+					line-height: 30px;
+				}
+			}
+
+			&__info {
+				margin-top: 4.5rem;
+				font-size: 1.9rem;
+			}
+		}
+
+		.audit {
+			margin-top: 10.5rem;
+			padding-inline: 3rem;
+
+			&__headline {
+				margin-top: 5.2rem;
+				font-size: 3.2rem;
+				line-height: 56px;
+			}
+
+			&__text {
+				padding: 1rem 0 6rem;
+				max-width: 333px;
+				line-height: 30px;
+			}
+
+			&__btn {
+				margin: 7.5rem 0 6.7rem;
+				padding: 2.1rem 4.2rem;
+				font-size: 1.7rem;
+			}
+		}
+
+		.features {
+			&__container {
+				&:nth-of-type(2) {
+					margin-block: 8rem;
+				}
+			}
+
+			&__headline {
+				font-size: 2.7rem;
+			}
+
+			&__text {
+				padding: 2.5rem 3rem 5rem;
+				line-height: 32px;
+			}
+
+			&__img {
+				height: 310px;
+			}
+
+			&__contains {
+				font-size: 2.4rem;
+			}
+
+			&__box {
+				padding-bottom: 1rem;
+			}
+		}
+
+		.monitoring {
+			&__img {
+				height: 310px;
+				object-position: 50% 0%;
+			}
+
+			&__box {
+				margin-bottom: 6.5rem;
+				padding-inline: 3rem;
+				&-headline {
+					margin-bottom: 1.3rem;
+					font-size: 2.2rem;
+					line-height: 36px;
+				}
+
+				&-text {
+					line-height: 30px;
+				}
+			}
+		}
+
+		.reviews {
+			margin-top: 10.5rem;
+			padding: 6.9rem 3rem 7.5rem;
+
+			&__box {
+				&-icon {
+					width: 67px;
+				}
+
+				&-text {
+					font-size: 1.8rem;
+					line-height: 32px;
+				}
+
+				&-name {
+					font-size: 1.8rem;
+				}
+			}
+		}
+
+		.faq {
+			padding-inline: 3rem;
+
+			&__box {
+				margin-bottom: 3.1rem;
+
+				&-question {
+					font-size: 2.1rem;
+				}
+
+				&-icon {
+					width: 30px;
+				}
+			}
+		}
+
+		.cities {
+			padding-inline: 3rem;
+			margin-top: 10.5rem;
+
+			.city__container {
+				margin-bottom: 6.3rem;
+
+				&-headline {
+					margin-bottom: 3.2rem;
+					max-width: 201px;
+					line-height: 35px;
+					font-size: 2.6rem;
+				}
+
+				&-box {
+					div {
+						padding-bottom: 1.5rem;
+
+						span {
+							margin-right: 0.8rem;
+							width: 5px;
+							height: 5px;
+						}
+					}
+					&-name {
+						font-size: 1.8rem;
+					}
+				}
+			}
+		}
+	}
+
+	.footer {
+		margin-top: 10.5rem;
+
+		&__nav {
+			padding-inline: 3rem;
+			height: 85px;
+
+			&-icon {
+				width: 39.66px;
+				height: 39.56px;
+			}
+
+			&-link {
+				font-size: 2rem;
+			}
+		}
+
+		&__body {
+			font-size: 1.8rem;
+		}
+
+		&__left-box {
+			&-icon {
+				width: 26.14px;
+				height: 30.5px;
+			}
+
+			&-text {
+				max-width: 218px;
+			}
+		}
+
+		// &__right-box {
+		// 	&-link {
+		// 		&-flag-icon {
+		// 			width: 18px;
+		// 		}
+		// 	}
+		// }
+
+		&__img-box {
+			gap: 4.8rem;
+			margin-top: 4.8rem;
+		}
+
+		&__big-family {
+			width: 218px;
+		}
+
+		&__known-company {
+			width: 222px;
+		}
+
+		&__copyright {
+			height: 85px;
+		}
+	}
+
+	.subpage {
+		padding-inline: 3rem;
+
+		.about {
+			margin-top: 18.2rem;
+
+			&__img {
+				height: 450px;
+			}
+
+			&__box {
+				line-height: 30px;
+
+				&-text {
+					&:nth-child(1) {
+						margin-bottom: 2rem;
+					}
+				}
+			}
+		}
+
+		.certificates {
+			&__box {
+				gap: 2rem;
+
+				&-img {
+					width: calc(50% - 10px);
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		.header-nests {
+			margin-top: 77px;
+			height: 295px;
+
+			&__headline {
+				font-size: 3rem;
+				line-height: 46px;
+			}
+
+			&__text {
+				font-size: 1.7rem;
+				line-height: 23px;
+			}
+		}
+
+		.nests {
+			.section-heading {
+				margin-bottom: 3rem;
+				line-height: 47px;
+			}
+
+			&__container {
+				&-img {
+					height: 285px;
+				}
+
+				&-text-box {
+					padding-inline: 3rem;
+
+					&-text {
+						line-height: 30px;
+
+						&:first-of-type {
+							margin-bottom: 1.5rem;
+						}
+					}
+				}
+			}
+		}
+
+		.stand-out {
+			&__box {
+				&-img {
+					&--special-size {
+						width: 61px !important;
+					}
+				}
+			}
+		}
+
+		.audit {
+			padding-inline: 1.6rem;
+			&__headline {
+				font-size: 3.4rem;
+				line-height: 55px;
+			}
+
+			&__text {
+				padding: 1.5rem 0 5rem;
+			}
+
+			&__img {
+				width: 266px;
+			}
+
+			&__btn {
+				margin: 7rem 0 6.7rem;
+			}
+		}
+
+		.faq {
+			&__box {
+				&-container {
+					gap: 2rem;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.bytom {
+			.header-nests {
+				&__text {
+					max-width: 320px;
+				}
+			}
+
+			.audit {
+				padding-inline: 3rem;
+			}
+		}
+	}
+
+	.bedbugs-subpage {
+		.header-bedbugs {
+			&__headline {
+				max-width: 370px;
+			}
+			&__text {
+				max-width: 300px;
+			}
+		}
+
+		.process {
+			&__container {
+				&-img {
+					height: 285px;
+				}
+			}
+
+			&__box {
+				margin-bottom: 7.8rem;
+				padding-inline: 3rem;
+
+				&-heading {
+					margin-bottom: 2.5rem;
+					font-size: 2.6rem;
+					line-height: 39px;
+				}
+
+				&-text {
+					p {
+						font-size: 1.7rem;
+						line-height: 30px;
+						margin-bottom: 1.5rem;
+					}
+				}
+			}
+		}
+
+		.stand-out__box:nth-of-type(2) {
+			.stand-out__box-text {
+				max-width: 303px;
+			}
+		}
+
+		.audit {
+			&__img {
+				width: 290px;
+				height: 290px;
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.firmAndInstitutions-subpage {
+			.header-nests {
+				&__headline {
+					max-width: 333px;
+				}
+
+				&__text {
+					max-width: 280px;
+				}
+			}
+
+			.main {
+				.what-companies {
+					&__box {
+						margin-inline: 3rem;
+
+						&-img {
+							width: 48px;
+						}
+
+						&-heading {
+							font-size: 2.2rem;
+						}
+
+						&-text {
+							margin-block: 1rem 2rem;
+							line-height: 23px;
+						}
+
+						&-link {
+							font-size: 1.9rem;
+						}
+					}
+				}
+
+				.firm-offer {
+					.section-heading {
+						margin-bottom: 3rem;
+					}
+
+					padding-inline: 3rem;
+					&__box {
+						margin-bottom: 2.8rem;
+
+						&:last-child {
+							margin-bottom: 0;
+						}
+
+						&-heading {
+							margin-bottom: 0.8rem;
+							font-size: 2rem;
+							line-height: 26px;
+						}
+
+						&-text {
+							line-height: 25px;
+						}
+					}
+				}
+
+				.logos {
+					&__container {
+						gap: 6.4rem;
+						&-logo {
+							&:nth-child(1) {
+								width: 135px;
+							}
+
+							&:nth-child(2) {
+								width: 169px;
+							}
+
+							&:nth-child(3) {
+								width: 152px;
+							}
+
+							&:nth-child(4) {
+								width: 234px;
+							}
+
+							&:nth-child(5) {
+								width: 190px;
+							}
+
+							&:nth-child(6) {
+								width: 72px;
+							}
+						}
+					}
+				}
+
+				.firmAndInstitutions-stand-out {
+					margin-top: 10.5rem;
+					padding-block: 6.9rem 7.5rem;
+
+					.stand-out__box {
+						&:nth-child(1) {
+							.stand-out__box-img {
+								width: 61px;
+							}
+						}
+						&:nth-child(2) {
+							.stand-out__box-img {
+								width: 68px;
+							}
+						}
+						&:nth-child(3) {
+							.stand-out__box-img {
+								width: 63px;
+							}
+
+							.stand-out__box-text {
+								max-width: 280px;
+							}
+						}
+					}
+				}
+
+				.firm-desc {
+					.section-heading {
+						margin-bottom: 3rem;
+						line-height: 39px;
+					}
+					&__box {
+						&-text {
+							padding-inline: 3rem;
+							line-height: 25px;
+						}
+
+						&-img {
+							height: 275px;
+						}
+					}
+				}
+
+				.audit {
+					margin-top: 10.5rem;
+					padding-inline: 3rem;
+
+					&__headline {
+						margin-top: 5.2rem;
+						font-size: 3.2rem;
+						line-height: 56px;
+					}
+
+					&__text {
+						padding: 1rem 0 6rem;
+						max-width: 333px;
+						line-height: 30px;
+					}
+
+					&__btn {
+						margin: 7.5rem 0 6.7rem;
+						padding: 2.1rem 4.2rem;
+						font-size: 1.7rem;
+					}
+				}
+
+				// .audit {
+				// 	padding-inline: 3rem;
+				// }
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.bytom-rodent-control {
+			.header-nests {
+				&__text {
+					max-width: 298px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck-rodent-control {
+			.header-nests {
+				&__headline {
+					max-width: 370px;
+				}
+			}
+		}
+	}
+
+	.bedbugs-subpage {
+		&.bytom-disinfection {
+			.audit {
+				&__headline {
+					max-width: 341px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck-bedbugs {
+			.header-nests {
+
+				&__headline {
+					max-width: 303px;
+				}
+
+				&__text {
+					max-width: 288px;
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.piotrkow-firmAndInstitutions-subpage {
+			.main {
+				.audit {
+					&__btn {
+						line-height: 24px;
+					}
+				}
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck-firmAndInstitutions-subpage {
+			.section-heading {
+				line-height: 38px;
+			}
+			.header-nests {
+				&__headline {
+					max-width: 390px;
+				}
+
+				&__text {
+					max-width: 350px;
+				}
+			}
+		}
+	}
+
+	.privacy-policy {
+		margin-top: 18.2rem;
+		padding-inline: 3rem;
+
+		&__container {
+			&-heading {
+				font-size: 2rem;
+				line-height: 26px;
+			}
+
+			&-text {
+				line-height: 22px;
+			}
+		}
+	}
+}

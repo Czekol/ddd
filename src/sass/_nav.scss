@@ -1,0 +1,153 @@
+.stop-scrolling {
+	overflow-y: hidden;
+}
+
+.wrapper {
+	margin-inline: auto;
+	max-width: 1200px;
+	width: 100%;
+}
+
+.nav {
+	position: fixed;
+	top: 0;
+	width: 100%;
+	padding: 0 2rem 0 1.4rem;
+	height: 73px;
+	background-color: #0a3333;
+	z-index: 10;
+
+	.wrapper {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		height: 100%;
+	}
+
+	&__logo {
+		display: flex;
+		align-items: center;
+		width: 69px;
+		&-img {
+			width: 100%;
+		}
+	}
+
+	&__hamburger {
+		width: 34.2px;
+		height: 26.6px;
+		&-img {
+			width: 100%;
+		}
+	}
+
+	.next-offer {
+		display: none;
+
+		&.show {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+		}
+		
+		&.hide {
+			display: none;
+		}
+	}
+	
+	.next-offer-btn {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+
+		&.hide {
+			display: none;
+		}
+
+		&.show {
+			display: flex;
+		}
+	}
+
+	.first-offer {
+		&.show {
+			display: block;
+		}
+	}
+
+	.back-second-offer {
+		display: none;
+		margin-bottom: 0;
+
+		img {
+			transform: rotate(90deg);
+		}
+		&.show {
+			display: flex;
+			align-items: center;
+			gap: 0.5rem;
+		}
+
+		&.hide {
+			display: none;
+		}
+	}
+
+	&__links {
+		position: absolute;
+		top: 73px;
+		left: 0;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		// padding-top: 4rem;
+		// padding-top: 9rem;
+		// padding-top: 6rem;
+		width: 100%;
+		height: calc(100vh - 73px);
+		//! porobic to na innych zaraz te height
+		background-color: #063737;
+		transform: translateX(100%);
+		transition: transform 0.3s ease-out;
+
+		.dropdown-menu {
+			// margin-bottom: 6.4rem;
+			// margin-bottom: 4rem;
+			&__box {
+				display: none;
+			}
+		}
+
+		&.show {
+			transform: translateX(0%);
+		}
+
+		&-link {
+			display: flex;
+			align-items: center;
+
+			// margin-bottom: 6.4rem;
+			margin-bottom: 3.5rem;
+			color: #fff;
+			font-size: 2.5rem;
+
+			&:last-child {
+				// margin-bottom: 0;
+			}
+
+			&.hide {
+				display: none;
+			}
+
+			&.dropdown-menu-desktop {
+				display: none;
+			}
+
+			&-icon {
+				width: 15px;
+				transform: rotate(-90deg);
+			}
+		}
+	}
+}
