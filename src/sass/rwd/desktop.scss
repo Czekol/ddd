@@ -954,6 +954,51 @@
 		}
 	}
 
+	.wood-pests {
+		.header-nests {
+			background-position-y: 41%;
+
+			&__text {
+				max-width: 800px !important;
+			}
+		}
+
+		.nests {
+			&__container {
+				&-img {
+					height: 608px;
+				}
+			}
+		}
+
+		.audit {
+			.wrapper {
+				grid-template-columns: repeat(auto-fit, minmax(543px, 1fr));
+				max-width: 1000px;
+			}
+
+			&__headline {
+			}
+
+			&__text {
+				max-width: 543px;
+			}
+
+			&__btn {
+			}
+
+			&__img {
+				width: 385px;
+			}
+		}
+
+		.faq {
+			&__container {
+				max-width: 865px;
+			}
+		}
+	}
+
 	.privacy-policy {
 		.wrapper {
 			max-width: 900px;

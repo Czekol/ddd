@@ -38,7 +38,7 @@
 						display: flex;
 						align-items: center;
 						padding: 2rem 3.2rem;
-						width: 233px;
+						width: 234px;
 						background-color: #092f2f;
 						border-bottom: 1px solid #0a3333;
 						color: #fff;
@@ -63,7 +63,7 @@
 						&-icon {
 							margin-right: 1rem;
 							width: 19px;
-
+							object-fit: cover;
 							&.black-icon {
 								filter: brightness(0) invert(1);
 							}
@@ -660,6 +660,34 @@
 				.wrapper {
 					max-width: 900px;
 				}
+			}
+		}
+	}
+
+	.wood-pests {
+		.reviews {
+			.section-heading {
+				max-width: 870px;
+			}
+		}
+
+		.stand-out {
+			&__box {
+				&-icon {
+					width: 80px;
+				}
+			}
+		}
+
+		.audit {
+			&__img {
+				width: 370px;
+			}
+		}
+
+		.faq {
+			&__container {
+				max-width: 864px;
 			}
 		}
 	}

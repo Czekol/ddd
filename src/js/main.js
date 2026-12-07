@@ -1,78 +1,154 @@
 // Hamburger
-const hamburgerIcon = document.querySelector('.nav__hamburger')
-const navLinksBox = document.querySelector('.nav__links')
-const body = document.querySelector('body')
-const navLinks = document.querySelectorAll('.close-link-nav')
+const hamburgerIcon = document.querySelector('.nav__hamburger');
+const navLinksBox = document.querySelector('.nav__links');
+const body = document.querySelector('body');
+const navLinks = document.querySelectorAll('.close-link-nav');
+
 // NextOffer
-const nextOfferBtn = document.querySelector('.next-offer-btn')
-const nextOfferBox = document.querySelector('.next-offer')
-const firstOffer = document.querySelectorAll('.first-offer')
-const backSecondOfferBtn = document.querySelector('.back-second-offer')
+const nextOfferBtn = document.querySelector('.next-offer-btn');
+const nextOfferBox = document.querySelector('.next-offer');
+const mainLinksToHide = document.querySelectorAll('.first-offer, .remove-desktop'); 
+const backSecondOfferBtn = document.querySelector('.back-second-offer');
+
 // Faq
-const faqBox = document.querySelectorAll('.faq__box-container')
+const faqBox = document.querySelectorAll('.faq__box-container');
+
 // CurrentYear
-const year = document.querySelector('.footer__copyright-year')
+const year = document.querySelector('.footer__copyright-year');
 
 const hamburgerMenu = () => {
-	if (window.innerWidth < 1024) {
-		navLinksBox.classList.toggle('show')
-		body.classList.toggle('stop-scrolling')
-	}
-}
+    if (window.innerWidth < 1024) {
+        navLinksBox.classList.toggle('show');
+        body.classList.toggle('stop-scrolling');
+    }
+};
 
 const nextOffer = () => {
-	nextOfferBox.classList.add('show')
-	firstOffer.forEach(el => el.classList.add('hide'))
-	nextOfferBtn.classList.add('hide')
-	backSecondOfferBtn.classList.add('show')
-
-	if (nextOfferBox.classList.contains('hide')) {
-		nextOfferBox.classList.remove('hide')
-		firstOffer.forEach(el => el.classList.remove('show'))
-		nextOfferBtn.classList.remove('show')
-		backSecondOfferBtn.classList.remove('hide')
-	}
-}
+    nextOfferBox.classList.add('show');
+    nextOfferBox.classList.remove('hide');
+    
+    // Ukrywa "O nas", "Blog", "Kontakt" oraz "Firmy i instytucje"
+    mainLinksToHide.forEach(el => {
+        el.classList.add('hide');
+        el.classList.remove('show');
+    });
+    
+    nextOfferBtn.classList.add('hide');
+    nextOfferBtn.classList.remove('show');
+    
+    backSecondOfferBtn.classList.add('show');
+    backSecondOfferBtn.classList.remove('hide');
+};
 
 const backNextOffer = () => {
-	nextOfferBox.classList.add('hide')
-	firstOffer.forEach(el => el.classList.add('show'))
-	nextOfferBtn.classList.add('show')
-	backSecondOfferBtn.classList.add('hide')
-
-	if (nextOfferBox.classList.contains('show')) {
-		nextOfferBox.classList.remove('show')
-		firstOffer.forEach(el => el.classList.remove('hide'))
-		nextOfferBtn.classList.remove('hide')
-		backSecondOfferBtn.classList.remove('show')
-	}
-}
+    nextOfferBox.classList.add('hide');
+    nextOfferBox.classList.remove('show');
+    
+    // Przywraca główne linki nawigacji
+    mainLinksToHide.forEach(el => {
+        el.classList.add('show');
+        el.classList.remove('hide');
+    });
+    
+    nextOfferBtn.classList.add('show');
+    nextOfferBtn.classList.remove('hide');
+    
+    backSecondOfferBtn.classList.add('hide');
+    backSecondOfferBtn.classList.remove('show');
+};
 
 const slideDown = e => {
-	const faq__box = e.target.closest('.faq__box')
-	const faq__boxText = faq__box.querySelector('.faq__box-text')
-	const faq__boxIcon = faq__box.querySelector('.faq__box-icon')
+    const faqBoxContainer = e.target.closest('.faq__box');
+    if (!faqBoxContainer) return;
 
-	faq__boxText.classList.toggle('show')
-	faq__boxIcon.setAttribute('src', 'dist/img/minus.jpg')
+    const faqText = faqBoxContainer.querySelector('.faq__box-text');
+    const faqIcon = faqBoxContainer.querySelector('.faq__box-icon');
 
-	if (!faq__boxText.classList.contains('show')) {
-		faq__boxIcon.setAttribute('src', 'dist/img/plus.jpg')
-	}
-}
+    faqText.classList.toggle('show');
+    
+    if (faqText.classList.contains('show')) {
+        faqIcon.setAttribute('src', 'dist/img/minus.jpg');
+    } else {
+        faqIcon.setAttribute('src', 'dist/img/plus.jpg');
+    }
+};
 
 const currentYear = () => {
-	year.textContent = new Date().getFullYear()
-}
+    if (year) {
+        year.textContent = new Date().getFullYear();
+    }
+};
 
-currentYear()
+currentYear();
 
+const checkOpeningHours = () => {
+    const stateEl = document.querySelector('.opening-hours__state');
+    const timeEl = document.querySelector('.opening-hours__closing-time');
+    const items = document.querySelectorAll('.opening-hours__item');
+    
+    // Zabezpieczenie, jeśli elementu nie ma na stronie
+    if (!stateEl || !timeEl || !items.length) return;
 
+    const now = new Date();
+    const day = now.getDay(); // 0 = Niedziela, 1 = Poniedziałek...
+    const hours = now.getHours();
+    
+    // Ustalenie godzin otwarcia dla bieżącego dnia
+    const isSunday = day === 0;
+    const openTime = isSunday ? 8 : 6;
+    const closeTime = isSunday ? 20 : 22;
+    
+    // Dopasowanie indeksu JS (gdzie niedziela to 0) do struktury HTML (gdzie poniedziałek to 0)
+    const domIndex = isSunday ? 6 : day - 1;
+    
+    // Pogrubienie dzisiejszego dnia
+    items.forEach((item, index) => {
+        if (index === domIndex) {
+            item.classList.add('opening-hours__item--today');
+        } else {
+            item.classList.remove('opening-hours__item--today');
+        }
+    });
+    
+    // Sprawdzanie czy w tym momencie jest otwarte
+    let isOpen = false;
+    let statusTimeText = '';
+    
+    if (hours >= openTime && hours < closeTime) {
+        isOpen = true;
+        statusTimeText = `Zamknięcie: ${closeTime}:00`;
+    } else if (hours < openTime) {
+        const formattedOpen = openTime < 10 ? `0${openTime}:00` : `${openTime}:00`;
+        statusTimeText = `Otwarcie: ${formattedOpen}`;
+    } else {
+        // Po zamknięciu (po 22:00 w tyg. lub po 20:00 w niedzielę)
+        if (day === 6) {
+            statusTimeText = 'Otwarcie: jutro 08:00';
+        } else {
+            statusTimeText = 'Otwarcie: jutro 06:00';
+        }
+    }
+    
+    // Aktualizacja interfejsu (zmiana klas i tekstów)
+    if (isOpen) {
+        stateEl.textContent = 'Otwarte';
+        stateEl.classList.add('opening-hours__state--open');
+        stateEl.classList.remove('opening-hours__state--close');
+    } else {
+        stateEl.textContent = 'Zamknięte';
+        stateEl.classList.add('opening-hours__state--close');
+        stateEl.classList.remove('opening-hours__state--open');
+    }
+    
+    timeEl.textContent = statusTimeText;
+};
 
+// Uruchomienie funkcji
+checkOpeningHours();
 
-hamburgerIcon.addEventListener('click', hamburgerMenu)
-navLinks.forEach(el => el.addEventListener('click', hamburgerMenu))
-nextOfferBtn.addEventListener('click', nextOffer)
-backSecondOfferBtn.addEventListener('click', backNextOffer)
-faqBox.forEach(el => el.addEventListener('click', slideDown))
-
+// Nasłuchiwanie zdarzeń
+hamburgerIcon.addEventListener('click', hamburgerMenu);
+navLinks.forEach(el => el.addEventListener('click', hamburgerMenu));
+nextOfferBtn.addEventListener('click', nextOffer);
+backSecondOfferBtn.addEventListener('click', backNextOffer);
+faqBox.forEach(el => el.addEventListener('click', slideDown));

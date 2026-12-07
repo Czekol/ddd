@@ -1,6 +1,7 @@
 @use 'reset';
 @use 'nav';
 @use 'style';
+@use 'opening-hours';
 @use 'footer';
 @use 'subpage';
 @use 'nests';
@@ -28,6 +29,8 @@
 @use 'pbedbugs';
 @use 'kbedbugs';
 @use 'rbedbugs';
+
+@use 'wood-pests';
 
 @use 'blog';
 @use 'blog-article';

@@ -1045,4 +1045,28 @@
 			}
 		}
 	}
+
+	.wood-pests {
+		.header-nests {
+			background-image: url('../../../dist/img/desktop-szkodniki-drewna-hero.jpg');
+
+			&__text {
+				max-width: 700px !important;
+			}
+		}
+
+		.audit {
+			&__headline {
+				max-width: 463px;
+			}
+
+			&__text {
+				max-width: 400px;
+			}
+
+			&__img {
+				width: 350px;
+			}
+		}
+	}
 }

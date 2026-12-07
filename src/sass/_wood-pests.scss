@@ -1,0 +1,28 @@
+.wood-pests {
+	.header-nests {
+		background-image: url('../../dist/img/mobile-szkodniki-drewna-hero.jpg');
+	}
+
+	.process {
+		&__container {
+			&-img {
+				object-position: 50% 50%;
+			}
+		}
+	}
+
+    .stand-out {
+        &__box {
+            &-icon {
+                width: 75px;
+            }
+        }
+    }
+
+    .audit {
+        &__img {
+            width: 250px;
+            height: auto !important;
+        }
+    }
+}

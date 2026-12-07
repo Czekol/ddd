@@ -1,0 +1,120 @@
+.opening-hours {
+	background-color: rgba(53, 118, 118, 0.1);
+	padding: 2.5rem;
+	border-radius: 8px;
+	margin-inline: 3rem;
+	margin-top: 11rem;
+
+	&__header {
+		display: flex;
+		gap: 1.5rem;
+		padding-bottom: 2.7rem;
+		border-bottom: 1px solid #c3cdcd;
+		margin-bottom: 2.7rem;
+	}
+
+	&__icon {
+		width: 40px;
+		height: 40px;
+	}
+
+	&__title-box {
+		display: flex;
+		flex-direction: column;
+		gap: 0.8rem;
+	}
+
+	&__title {
+		margin: 0;
+		font-size: 2.4rem;
+	}
+
+	&__status {
+		display: flex;
+		font-size: 1.7rem;
+		color: #2f2f2f;
+		gap: 0.8rem;
+	}
+
+	&__state {
+		font-weight: bold;
+
+		&--open {
+			color: #208000;
+		}
+
+		&--close {
+			color: #800000;
+		}
+	}
+
+	&__list {
+		display: flex;
+		flex-direction: column;
+		gap: 2rem;
+	}
+
+	&__item {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		color: #2f2f2f;
+		font-size: 1.8rem;
+
+		&--today {
+			font-weight: 600;
+		}
+	}
+
+	&__day {
+	}
+
+	&__time {
+		// &--closed {
+		// 	color: #656565;
+		// }
+	}
+}
+
+@media (min-width: 744px) {
+	.opening-hours {
+		padding: 3rem;
+		margin-inline: 6rem;
+		margin-top: 13rem;
+		max-width: 960px;
+		margin-inline: auto;
+
+		&__header {
+			gap: 1.8rem;
+			padding-bottom: 3.1rem;
+			margin-bottom: 3.1rem;
+		}
+
+		&__icon {
+			width: 44px;
+			height: 44px;
+		}
+
+		&__title {
+			font-size: 2.7rem;
+		}
+
+		&__status {
+			font-size: 1.8rem;
+		}
+
+		&__list {
+			gap: 2.2rem;
+		}
+
+		&__item {
+			font-size: 2rem;
+		}
+	}
+}
+
+@media (min-width: 744px) {
+	.opening-hours {
+		padding: 3.5rem 4rem;
+	}
+}
