@@ -1,0 +1,5 @@
+# Zależności instalowane przez npm (przywrócisz je poleceniem: npm install)
+node_modules/
+
+# Pliki systemowe macOS
+.DS_Store
