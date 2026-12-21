@@ -79,3 +79,160 @@
 		}
 	}
 }
+
+// Dłuższy opis firmy na stronie "O nas"
+.subpage {
+	.about-more {
+		max-width: 1116px;
+		margin-inline: auto;
+		color: #2f2f2f;
+		text-align: center;
+
+		.section-heading {
+			margin: 9rem 0 3.5rem;
+			color: #000;
+		}
+
+		&__text {
+			max-width: 640px;
+			margin: 0 auto 2.5rem;
+			line-height: 29px;
+		}
+
+		&__services,
+		&__features {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: 1.6rem;
+			list-style: none;
+		}
+
+		&__service {
+			display: flex;
+			flex-direction: column;
+			gap: 0.6rem;
+			padding: 2rem;
+			border: 1px solid #008080;
+			color: #2f2f2f;
+			transition: background-color 0.2s;
+
+			&:hover,
+			&:focus-visible {
+				background-color: rgba(0, 128, 128, 0.08);
+			}
+
+			&-title {
+				font-size: 1.9rem;
+				font-weight: 700;
+				color: #008080;
+			}
+
+			&-text {
+				line-height: 22px;
+			}
+		}
+
+		&__feature {
+			padding: 2.4rem 2rem;
+			border-top: 4px solid #008080;
+			background-color: rgba(53, 118, 118, 0.1);
+
+			&-title {
+				margin-bottom: 0.8rem;
+				font-size: 1.9rem;
+				color: #000;
+			}
+
+			&-text {
+				line-height: 25px;
+
+				a {
+					color: #008080;
+					text-decoration: underline;
+				}
+			}
+		}
+
+		&__cities {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			gap: 1rem;
+			list-style: none;
+		}
+
+		&__city {
+			padding: 1rem 1.8rem;
+			border: 1px solid #008080;
+			color: #006666;
+			font-size: 1.6rem;
+
+		}
+	}
+
+	.certificates .section-heading {
+		margin-bottom: 3rem;
+	}
+
+	.certificates__text {
+		max-width: 760px;
+		margin: 0 auto 4rem;
+		color: #2f2f2f;
+		line-height: 29px;
+		text-align: center;
+	}
+}
+
+@media (width >= 744px) {
+	.subpage .about-more {
+		&__services,
+		&__features {
+			grid-template-columns: repeat(2, 1fr);
+		}
+
+		// ostatnia karta sama w rzędzie zajmuje całą szerokość
+		&__feature:last-child:nth-child(2n + 1) {
+			grid-column: 1 / -1;
+		}
+	}
+}
+
+@media (width >= 1024px) {
+	.subpage {
+		.about-more {
+			&__services,
+			&__features {
+				grid-template-columns: repeat(3, 1fr);
+			}
+
+			&__feature:last-child:nth-child(2n + 1) {
+				grid-column: auto;
+			}
+
+			&__feature:last-child:nth-child(3n + 1) {
+				grid-column: 1 / -1;
+			}
+
+			&__text {
+				font-size: 1.8rem;
+			}
+		}
+
+		.certificates__text {
+			font-size: 1.8rem;
+		}
+	}
+}
+
+// Linki wewnątrz tekstu na podstronach usług (w kolorze strony zamiast domyślnego niebieskiego)
+.nests__container-text-box-text a,
+.faq__box-text a,
+.process__box-text a {
+	color: #008080;
+	font-weight: 600;
+	text-decoration: underline;
+
+	&:hover {
+		color: #006666;
+	}
+}

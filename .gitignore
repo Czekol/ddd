@@ -3,3 +3,6 @@ node_modules/
 
 # Pliki systemowe macOS
 .DS_Store
+
+# Source mapy z gulpa (tworzą się same przy budowaniu)
+*.css.map

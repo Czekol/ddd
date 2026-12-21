@@ -1,8 +1,75 @@
 RewriteEngine On
 
-# Przekierowuje HTTP na HTTPS ORAZ www. na non-www. w jednym kroku.
-RewriteCond %{HTTP_HOST} ^www\.dddbest\.pl [NC,OR]
-RewriteCond %{HTTPS} off
+# --- 0. Własna strona błędu (gdy adres nie istnieje) ---
+ErrorDocument 404 /404.html
+
+
+# --- 1. Stare adresy -> nowe (301, na stałe) ---
+RewriteRule ^bedbugs\.html$ https://dddbest.pl/czestochowa/odpluskwianie/ [R=301,L]
+RewriteRule ^nests\.html$ https://dddbest.pl/czestochowa/gniazda-os-i-szerszeni/ [R=301,L]
+RewriteRule ^firmyIinstytucje\.html$ https://dddbest.pl/czestochowa/firmy-i-instytucje/ [R=301,L]
+RewriteRule ^szkodniki-drewna\.html$ https://dddbest.pl/czestochowa/szkodniki-drewna/ [R=301,L]
+RewriteRule ^bbedbugs\.html$ https://dddbest.pl/bytom/odpluskwianie/ [R=301,L]
+RewriteRule ^bderatyzacja\.html$ https://dddbest.pl/bytom/deratyzacja/ [R=301,L]
+RewriteRule ^bdisinfection\.html$ https://dddbest.pl/bytom/dezynfekcja/ [R=301,L]
+RewriteRule ^bfirmyIinstytucje\.html$ https://dddbest.pl/bytom/firmy-i-instytucje/ [R=301,L]
+RewriteRule ^bnests\.html$ https://dddbest.pl/bytom/gniazda-os-i-szerszeni/ [R=301,L]
+RewriteRule ^pbedbugs\.html$ https://dddbest.pl/piotrkow-trybunalski/odpluskwianie/ [R=301,L]
+RewriteRule ^pderatyzacja\.html$ https://dddbest.pl/piotrkow-trybunalski/deratyzacja/ [R=301,L]
+RewriteRule ^pdisinfection\.html$ https://dddbest.pl/piotrkow-trybunalski/dezynfekcja/ [R=301,L]
+RewriteRule ^pfirmyIinstytucje\.html$ https://dddbest.pl/piotrkow-trybunalski/firmy-i-instytucje/ [R=301,L]
+RewriteRule ^gniazdo-os-szerszeni-piotrkow-trybunalski\.html$ https://dddbest.pl/piotrkow-trybunalski/gniazda-os-i-szerszeni/ [R=301,L]
+RewriteRule ^radomsko-odpluskiwanie\.html$ https://dddbest.pl/radomsko/odpluskwianie/ [R=301,L]
+RewriteRule ^radomsko-deratyzacja\.html$ https://dddbest.pl/radomsko/deratyzacja/ [R=301,L]
+RewriteRule ^radomsko-dezynfekcja\.html$ https://dddbest.pl/radomsko/dezynfekcja/ [R=301,L]
+RewriteRule ^radomsko-ddd-firmy-instytucje\.html$ https://dddbest.pl/radomsko/firmy-i-instytucje/ [R=301,L]
+RewriteRule ^gniazda-os-szerszeni-radomsko\.html$ https://dddbest.pl/radomsko/gniazda-os-i-szerszeni/ [R=301,L]
+RewriteRule ^kbedbugs\.html$ https://dddbest.pl/klobuck/odpluskwianie/ [R=301,L]
+RewriteRule ^kderatyzacja\.html$ https://dddbest.pl/klobuck/deratyzacja/ [R=301,L]
+RewriteRule ^kdisinfection\.html$ https://dddbest.pl/klobuck/dezynfekcja/ [R=301,L]
+RewriteRule ^kfirmyiinstytucje\.html$ https://dddbest.pl/klobuck/firmy-i-instytucje/ [R=301,L]
+RewriteRule ^gniazda-os-szerszeni-klobuck\.html$ https://dddbest.pl/klobuck/gniazda-os-i-szerszeni/ [R=301,L]
+RewriteRule ^page\.html$ https://dddbest.pl/o-nas/ [R=301,L]
+RewriteRule ^privacy-policy\.html$ https://dddbest.pl/polityka-prywatnosci/ [R=301,L]
+RewriteRule ^ua\.html$ https://dddbest.pl/ua/ [R=301,L]
+RewriteRule ^blog\.html$ https://dddbest.pl/blog/ [R=301,L]
+RewriteRule ^blog/chrobotanie-na-strychu\.html$ https://dddbest.pl/blog/chrobotanie-na-strychu/ [R=301,L]
+RewriteRule ^blog/czy-warto-wykonywac-dezynsekcje-raz-do-roku\.html$ https://dddbest.pl/blog/czy-warto-wykonywac-dezynsekcje-raz-do-roku/ [R=301,L]
+RewriteRule ^blog/ile-kosztuje-usuniecie-gniazda-os-lub-szerszeni-w-2026-roku\.html$ https://dddbest.pl/blog/ile-kosztuje-usuniecie-gniazda-os-lub-szerszeni-w-2026-roku/ [R=301,L]
+RewriteRule ^blog/mrowki-w-kuchni\.html$ https://dddbest.pl/blog/mrowki-w-kuchni/ [R=301,L]
+RewriteRule ^blog/ugryzienie-pluskwy-jak-wyglada-i-jak-odroznic-je-od-komara\.html$ https://dddbest.pl/blog/ugryzienie-pluskwy-jak-wyglada-i-jak-odroznic-je-od-komara/ [R=301,L]
+RewriteRule ^blog/usuwanie-gniazd-os-szerszeni-podbitka-czestochowa\.html$ https://dddbest.pl/blog/usuwanie-gniazd-os-szerszeni-podbitka-czestochowa/ [R=301,L]
+RewriteRule ^ppdisinfection\.html$ https://dddbest.pl/piotrkow-trybunalski/dezynfekcja/ [R=301,L]
+
+# --- 2. /index.html -> /  oraz  /folder/index.html -> /folder/ ---
+RewriteCond %{THE_REQUEST} \s/+([^?\s]*/)?index\.html[\s?]
+RewriteRule ^(.*/)?index\.html$ https://dddbest.pl/$1 [R=301,L]
+
+# --- 3. Sam adres miasta (nie ma jeszcze takiej strony) -> strona główna ---
+RewriteRule ^(czestochowa|bytom|piotrkow-trybunalski|radomsko|klobuck)/?$ https://dddbest.pl/ [R=302,L]
+
+# --- 4. www -> bez www ---
+RewriteCond %{HTTP_HOST} ^www\.dddbest\.pl$ [NC]
 RewriteRule ^(.*)$ https://dddbest.pl/$1 [R=301,L]
 
-#
+# --- 5. http -> https ---
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteCond %{HTTP_HOST} ^dddbest\.pl$ [NC]
+RewriteRule ^(.*)$ https://dddbest.pl/$1 [R=301,L]
+
+# --- 6. Pamięć podręczna przeglądarki ---
+<IfModule mod_headers.c>
+	# zdjęcia i czcionki: 30 dni
+	<FilesMatch "\.(jpe?g|png|gif|webp|svg|ico|woff2?)$">
+		Header set Cache-Control "public, max-age=2592000"
+	</FilesMatch>
+	# style i skrypty: 1 dzień (mają stałe nazwy, więc poprawki muszą szybko docierać)
+	<FilesMatch "\.(css|js)$">
+		Header set Cache-Control "public, max-age=86400"
+	</FilesMatch>
+	# strony: przed użyciem zawsze sprawdź, czy jest nowsza wersja
+	<FilesMatch "\.html$">
+		Header set Cache-Control "no-cache"
+	</FilesMatch>
+</IfModule>

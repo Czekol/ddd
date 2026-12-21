@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nie znaleziono strony – DDD BEST</title>
+    <!-- Strona błędu: nie pokazujemy jej w Google -->
+    <meta name="robots" content="noindex">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="icon" href="/dist/img/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/dist/css/main.min.css">
+</head>
+
+<body>
+    <!-- @include 'nav.kit' -->
+
+    <main class="main">
+        <section class="not-found">
+            <p class="not-found__code">404</p>
+            <h1 class="not-found__headline">Nie znaleźliśmy tej strony</h1>
+            <p class="not-found__text">Adres mógł się zmienić albo zawiera literówkę. Wróć na stronę główną
+                lub wybierz usługę poniżej. Jeśli potrzebujesz pomocy od razu, po prostu zadzwoń.</p>
+
+            <div class="not-found__buttons">
+                <a href="/" class="not-found__btn">Strona główna</a>
+                <a href="tel:+48601946132" class="not-found__btn not-found__btn--secondary">Zadzwoń: 601 946 132</a>
+            </div>
+        </section>
+
+        <section class="related">
+            <div class="related__group">
+                <h2 class="related__title">Nasze usługi</h2>
+                <ul class="related__list">
+                    <li><a href="/czestochowa/odpluskwianie/" class="related__link">Odpluskwianie</a></li>
+                    <li><a href="/czestochowa/gniazda-os-i-szerszeni/" class="related__link">Usuwanie os i szerszeni</a></li>
+                    <li><a href="/czestochowa/szkodniki-drewna/" class="related__link">Szkodniki drewna</a></li>
+                    <li><a href="/#dezynsekcja" class="related__link">Dezynsekcja</a></li>
+                    <li><a href="/czestochowa/deratyzacja/" class="related__link">Deratyzacja</a></li>
+                    <li><a href="/czestochowa/dezynfekcja/" class="related__link">Dezynfekcja</a></li>
+                    <li><a href="/czestochowa/firmy-i-instytucje/" class="related__link">DDD dla firm</a></li>
+                    <li><a href="/blog/" class="related__link">Blog</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- @include 'footer.kit' -->
+
+    <script src="/dist/js/main.min.js"></script>
+</body>
+
+</html>

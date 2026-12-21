@@ -18,3 +18,48 @@
 		}
 	}
 }
+
+// Treść polityki prywatności (listy, linki, wstęp)
+.privacy-policy {
+	max-width: 900px;
+	margin-inline: auto;
+	color: #2f2f2f;
+
+	&__intro {
+		margin-bottom: 5rem;
+		line-height: 25px;
+		text-align: center;
+	}
+
+	&__container-text {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+
+		ul {
+			display: flex;
+			flex-direction: column;
+			gap: 0.8rem;
+			padding-left: 2rem;
+			list-style: disc;
+		}
+
+		a {
+			color: #008080;
+		}
+	}
+
+	&__container-heading {
+		color: #000;
+	}
+}
+
+@media (width >= 1024px) {
+	.privacy-policy {
+		&__intro,
+		&__container-text {
+			font-size: 1.7rem;
+			line-height: 27px;
+		}
+	}
+}

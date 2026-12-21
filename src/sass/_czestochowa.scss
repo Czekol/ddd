@@ -1,0 +1,21 @@
+// Zdjęcia na górze stron Częstochowy: deratyzacja i dezynfekcja.
+// Żeby podmienić zdjęcie, wrzuć nowe do src/img pod tą samą nazwą
+// (albo zmień nazwę pliku tutaj). Reszta wyglądu jest wspólna z innymi miastami.
+
+.nests-subpage.czestochowa-rodent-control .header-nests {
+	background-image: url('../../dist/img/czestochowa-deratyzacja-hero-mobile.jpg') !important;
+}
+
+.nests-subpage.czestochowa-disinfection .header-nests.header-bedbugs {
+	background-image: url('../../dist/img/czestochowa-dezynfekcja-hero-mobile.jpg') !important;
+}
+
+@media (width >= 744px) {
+	.nests-subpage.czestochowa-rodent-control .header-nests {
+		background-image: url('../../dist/img/czestochowa-deratyzacja-hero-desktop.jpg') !important;
+	}
+
+	.nests-subpage.czestochowa-disinfection .header-nests.header-bedbugs {
+		background-image: url('../../dist/img/czestochowa-dezynfekcja-hero-desktop.jpg') !important;
+	}
+}

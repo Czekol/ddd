@@ -1,0 +1,117 @@
+// Linki do powiązanych usług i artykułów (dół podstron i wpisów na blogu)
+.related {
+	display: flex;
+	flex-direction: column;
+	gap: 4rem;
+	max-width: 960px;
+	margin: 10rem auto 0;
+	padding-inline: 2rem;
+	text-align: center;
+
+	&__title {
+		margin-bottom: 1.8rem;
+		font-size: 2.2rem;
+		line-height: 30px;
+	}
+
+	&__list {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 1rem;
+		list-style: none;
+	}
+
+	&__link {
+		display: inline-block;
+		padding: 1rem 1.6rem;
+		border: 1px solid #008080;
+		background-color: #fff;
+		color: #006666;
+		font-size: 1.5rem;
+		line-height: 20px;
+
+		&:hover,
+		&:focus-visible {
+			background-color: #008080;
+			color: #fff;
+		}
+	}
+}
+
+.blog-article .related {
+	margin-block: 7rem 3rem;
+}
+
+// Strona błędu 404
+.not-found {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	max-width: 760px;
+	margin: 17rem auto 0;
+	padding-inline: 2rem;
+	text-align: center;
+
+	&__code {
+		font-family: 'Playfair Display', serif;
+		font-size: 9rem;
+		line-height: 1;
+		color: #008080;
+	}
+
+	&__headline {
+		margin: 2rem 0 1.5rem;
+		font-size: 2.8rem;
+		line-height: 38px;
+	}
+
+	&__text {
+		color: #2f2f2f;
+		line-height: 29px;
+	}
+
+	&__buttons {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 1.5rem;
+		margin-top: 4rem;
+	}
+
+	&__btn {
+		padding: 2rem 4rem;
+		border: 1px solid #008080;
+		background-color: #008080;
+		color: #fff;
+		font-size: 1.5rem;
+
+		&--secondary {
+			background-color: #fff;
+			color: #008080;
+		}
+	}
+}
+
+.not-found + .related {
+	margin-bottom: 10rem;
+}
+
+@media (width >= 1024px) {
+	.not-found {
+		margin-top: 20rem;
+
+		&__code {
+			font-size: 12rem;
+		}
+
+		&__headline {
+			font-size: 3.6rem;
+			line-height: 48px;
+		}
+
+		&__text {
+			font-size: 1.8rem;
+		}
+	}
+}

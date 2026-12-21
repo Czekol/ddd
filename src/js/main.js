@@ -67,9 +67,9 @@ const slideDown = e => {
     faqText.classList.toggle('show');
     
     if (faqText.classList.contains('show')) {
-        faqIcon.setAttribute('src', 'dist/img/minus.jpg');
+        faqIcon.setAttribute('src', '/dist/img/minus.jpg');
     } else {
-        faqIcon.setAttribute('src', 'dist/img/plus.jpg');
+        faqIcon.setAttribute('src', '/dist/img/plus.jpg');
     }
 };
 

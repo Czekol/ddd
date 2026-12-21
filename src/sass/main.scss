@@ -38,8 +38,12 @@
 @use 'articles/podbitka-czestochowa-blog';
 
 @use 'privacy-policy';
+@use 'related-links';
 @use 'rwd/iphone16';
 @use 'rwd/iphone16pro';
-@use 'rwd/ipadmini.scss';
+@use 'rwd/ipadmini';
 @use 'rwd/ipadpro';
 @use 'rwd/desktop';
+
+// Na końcu, żeby nadpisać zdjęcia Bytomia, z których korzystają strony Częstochowy
+@use 'czestochowa';

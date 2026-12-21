@@ -884,42 +884,47 @@
 				background-image: url('../../../dist/img/radomsko-hero-desktop.jpg') !important;
 			}
 		}
+	}
 
-		.nests-subpage {
-			&.bytom-rodent-control {
-				.header-nests {
-					background-image: url('../../../dist/img/szczury-hero-desktop.jpg') !important;
-					background-position: 20%;
+	// UWAGA: poniższe reguły zdjęć na górze stron były kiedyś zagnieżdżone w cudzych blokach
+	// (np. .bedbugs-subpage .nests-subpage ...), przez co nigdy się nie włączały.
+	// Kolejność reguł ma znaczenie (strony Piotrkowa i Kłobucka mają też klasy Bytomia),
+	// dlatego reguły Bytomia wykluczają inne miasta przez :not().
+
+	.nests-subpage {
+		&.bytom-rodent-control:not(.piotrkow-rodent-control):not(.klobuck-rodent-control):not(.czestochowa-rodent-control) {
+			.header-nests {
+				background-image: url('../../../dist/img/szczury-hero-desktop.jpg') !important;
+				background-position: 20%;
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck-rodent-control {
+			.header-nests {
+				background-image: url('../../../dist/img/kderatyzacja-hero-destkop.jpg') !important;
+
+				&__headline {
+					max-width: 700px;
 				}
 			}
 		}
+	}
 
-		.nests-subpage {
-			&.klobuck-rodent-control {
-				.header-nests {
-					background-image: url('../../../dist/img/kderatyzacja-hero-destkop.jpg') !important;
-
-					&__headline {
-						max-width: 700px;
-					}
-				}
+	.bedbugs-subpage {
+		&.bytom-disinfection:not(.piotrkow-disinfection):not(.klobuck-disinfection):not(.czestochowa-disinfection) {
+			.header-nests {
+				background-image: url('../../../dist/img/hero-dezynfekcja-desktop.jpg') !important;
+				background-position: 20%;
 			}
 		}
+	}
 
-		.bedbugs-subpage {
-			&.bytom-disinfection {
-				.header-nests {
-					background-image: url('../../../dist/img/hero-dezynfekcja-desktop.jpg') !important;
-					background-position: 20%;
-				}
-			}
-		}
-
-		.nests-subpage {
-			&.bytom-firmAndInstitutions-subpage {
-				.header-nests {
-					background-image: url('../../dist/img/b-firmy-hero-desktop.jpg') !important;
-				}
+	.nests-subpage {
+		&.bytom-firmAndInstitutions-subpage {
+			.header-nests {
+				background-image: url('../../dist/img/b-firmy-hero-desktop.jpg') !important;
 			}
 		}
 	}
@@ -953,81 +958,76 @@
 				}
 			}
 		}
+	}
 
-		.bedbugs-subpage {
-			&.piotrkow-disinfection {
-				.header-bedbugs {
-					background-size: cover;
-					background-position-y: 22%;
-					background-image: url('../../../dist/img/p-dezynfekcja-hero-desktop.jpg') !important;
+	.bedbugs-subpage {
+		&.piotrkow-disinfection {
+			.header-bedbugs {
+				background-size: cover;
+				background-position-y: 22%;
+				background-image: url('../../../dist/img/p-dezynfekcja-hero-desktop.jpg') !important;
+			}
+		}
+	}
+
+	.bedbugs-subpage {
+		&.klobuck-disinfection {
+			.header-bedbugs {
+				background-image: url('../../../dist/img/kdezynfekcja-hero-desktop.jpg') !important;
+				background-position-y: 24%;
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.piotrkow-bedbugs {
+			.header-nests {
+				background-position-y: 50%;
+				background-image: url('../../../dist/img/p-bedbugs-hero-desktop.jpg') !important;
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck-bedbugs {
+			.header-nests {
+				background-image: url('../../../dist/img/kbedbugs-hero-desktop.jpg') !important;
+
+				&__headline {
+					max-width: 433px;
+				}
+
+				&__text {
+					max-width: 355px;
 				}
 			}
 		}
+	}
 
-		.bedbugs-subpage {
-			&.klobuck-disinfection {
-				.header-bedbugs {
-					background-image: url('../../../dist/img/kdezynfekcja-hero-desktop.jpg') !important;
-					background-position-y: 24%;
+	.nests-subpage {
+		&.piotrkow-firmAndInstitutions-subpage {
+			.header-nests {
+				background-position-y: 30%;
+				background-image: url('../../dist/img/p-firmy-hero-desktop.jpg') !important;
+			}
+		}
+	}
+
+	.nests-subpage {
+		&.klobuck-firmAndInstitutions-subpage {
+			.header-nests {
+				background-position-y: 65%;
+				background-image: url('../../../dist/img/kfirmy-hero-desktop.jpg') !important;
+
+				&__headline {
+					max-width: 730px;
 				}
 			}
 		}
+	}
 
-		.nests-subpage {
-			&.piotrkow-bedbugs {
-				.header-nests {
-					background-position-y: 50%;
-					background-image: url('../../../dist/img/p-bedbugs-hero-desktop.jpg') !important;
-				}
-			}
-		}
-
-		.nests-subpage {
-			&.klobuck-bedbugs {
-				.header-nests {
-					background-image: url('../../../dist/img/kbedbugs-hero-desktop.png') !important;
-
-					&__headline {
-						max-width: 433px;
-					}
-
-					&__text {
-						max-width: 355px;
-					}
-				}
-			}
-		}
-
-		// .nests-subpage {
-		// 	&.radomsko-bedbugs {
-		// 		.header-nests {
-		// 			background-image: url('../../../dist/img/4345.jpg') !important;
-		// 		}
-		// 	}
-		// }
-
-		.nests-subpage {
-			&.piotrkow-firmAndInstitutions-subpage {
-				.header-nests {
-					background-position-y: 30%;
-					background-image: url('../../dist/img/p-firmy-hero-desktop.jpg') !important;
-				}
-			}
-		}
-
-		.nests-subpage {
-			&.klobuck-firmAndInstitutions-subpage {
-				.header-nests {
-					background-position-y: 65%;
-					background-image: url('../../../dist/img/kfirmy-hero-desktop.jpg') !important;
-
-					&__headline {
-						max-width: 730px;
-					}
-				}
-			}
-		}
-
+	// bez zmian: ta reguła jak dotąd działa tylko wewnątrz .nests-subpage
+	.nests-subpage {
 		.privacy-policy {
 			margin-top: 21.5rem;
 			padding-inline: 6rem;
